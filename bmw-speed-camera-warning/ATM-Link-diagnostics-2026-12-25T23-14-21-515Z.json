@@ -1,0 +1,4533 @@
+{
+  "app": "ATM Link",
+  "version": "1.20.1",
+  "utc": "2026-12-25T23:14:21.515Z",
+  "simEvidence": {
+    "line": 1,
+    "state": "prefixOnly",
+    "subscriberField": "usable",
+    "available": {
+      "subscriberNad": true,
+      "subscriberProfile": false,
+      "cardNad": false,
+      "cardProfile": false,
+      "cardD0ce": false
+    },
+    "codes": {
+      "subscriber": "250002",
+      "nad": "250002",
+      "d0ce": "250002",
+      "mgu": "250002"
+    },
+    "checks": {
+      "subscriberVsNad": "same",
+      "subscriberVsD0ce": "same",
+      "subscriberVsMgu": "same",
+      "subscriberVsProfile": "unavailable",
+      "nadVsD0ce": "same",
+      "nadVsMgu": "same",
+      "subscriptionNadVsProfile": "unavailable",
+      "cardNadVsProfile": "unavailable",
+      "cardD0ceVsProfile": "unavailable",
+      "cardNadVsD0ce": "unavailable"
+    },
+    "differences": [],
+    "active": "unavailable",
+    "activeSlot": null,
+    "simReady": true,
+    "observedAt": {
+      "nad": 1798240461352,
+      "d0ce": 1798240444822,
+      "mgu": 1798240433136
+    },
+    "sharedSource": "NAD/D0CE: NetworkRegistrationDataset",
+    "physicalSim": "unverified",
+    "referenceFirmware": "018.003.020",
+    "windowMs": 45000
+  },
+  "current": {
+    "line": 1,
+    "sim": 0,
+    "cs": 1,
+    "ps": 1,
+    "rat": 7,
+    "rssi": 28,
+    "code": "25002",
+    "data": 2,
+    "profile": 3,
+    "update": 1,
+    "date": "14.03.2024",
+    "lsc": 1,
+    "send": 1,
+    "startable": 1,
+    "testOTA": 0,
+    "fStatus": 0,
+    "r360": 1,
+    "finder": 0,
+    "home": "250002",
+    "at": 1798240461352
+  },
+  "d26e": {
+    "at": 1798240429256,
+    "state": "unavailable",
+    "tasu": {
+      "events": 1,
+      "pending": 0,
+      "transportPending": 0,
+      "shortFrames": 0,
+      "extraBytes": 0,
+      "other": 0,
+      "invalid": 0,
+      "complete": 1,
+      "maxBytes": 102,
+      "omitted": 0,
+      "samples": [
+        {
+          "ms": 304,
+          "bytes": 102,
+          "uds": 93,
+          "reported": 102,
+          "lengthBasis": "frame",
+          "kind": "positive"
+        }
+      ],
+      "elapsedMs": 315
+    }
+  },
+  "events": [
+    {
+      "line": 1,
+      "at": 1798223052925,
+      "key": "lsc",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798223052925,
+      "key": "r360",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798223085096,
+      "key": "r360",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798223085610,
+      "key": "sim",
+      "to": 6,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798223087958,
+      "key": "lsc",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798223375546,
+      "key": "sim",
+      "to": 0,
+      "from": 6
+    },
+    {
+      "line": 1,
+      "at": 1798223376155,
+      "key": "home",
+      "to": "250002",
+      "from": "310170"
+    },
+    {
+      "line": 1,
+      "at": 1798223391435,
+      "key": "sim",
+      "to": 6,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798223391896,
+      "key": "sim",
+      "to": 0,
+      "from": 6
+    },
+    {
+      "line": 1,
+      "at": 1798223406729,
+      "key": "startable",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798223406766,
+      "key": "startable",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798223650161,
+      "key": "update",
+      "to": 3,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798223650161,
+      "key": "startable",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798223650162,
+      "key": "update",
+      "to": 1,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798226392308,
+      "key": "startable",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798226416495,
+      "key": "lsc",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798226416495,
+      "key": "r360",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798226450672,
+      "key": "r360",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798226452768,
+      "key": "startable",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798226452773,
+      "key": "startable",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798226453185,
+      "key": "lsc",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798226621503,
+      "key": "startable",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798235041482,
+      "key": "startable",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798235126298,
+      "key": "update",
+      "to": 3,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798235126303,
+      "key": "startable",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798235126305,
+      "key": "update",
+      "to": 1,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798235632766,
+      "key": "startable",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798235635543,
+      "key": "update",
+      "to": 3,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798235635544,
+      "key": "update",
+      "to": 1,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798236032252,
+      "key": "date",
+      "to": "10.11.2021",
+      "from": "14.03.2024"
+    },
+    {
+      "line": 1,
+      "at": 1798236032252,
+      "key": "update",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798236032291,
+      "key": "profile",
+      "to": 2,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798236033750,
+      "key": "date",
+      "to": "14.03.2024",
+      "from": "10.11.2021"
+    },
+    {
+      "line": 1,
+      "at": 1798236033758,
+      "key": "profile",
+      "to": 3,
+      "from": 2
+    },
+    {
+      "line": 1,
+      "at": 1798236033758,
+      "key": "update",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798236257650,
+      "key": "update",
+      "to": 3,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798236257653,
+      "key": "update",
+      "to": 1,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798236276445,
+      "key": "profile",
+      "to": 2,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798236278729,
+      "key": "date",
+      "to": "10.11.2021",
+      "from": "14.03.2024"
+    },
+    {
+      "line": 1,
+      "at": 1798236278729,
+      "key": "update",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798236278730,
+      "key": "date",
+      "to": "14.03.2024",
+      "from": "10.11.2021"
+    },
+    {
+      "line": 1,
+      "at": 1798236278738,
+      "key": "profile",
+      "to": 3,
+      "from": 2
+    },
+    {
+      "line": 1,
+      "at": 1798236278739,
+      "key": "update",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798240168290,
+      "key": "profile",
+      "to": 2,
+      "from": 3
+    },
+    {
+      "line": 1,
+      "at": 1798240168290,
+      "key": "date",
+      "to": "10.11.2021",
+      "from": "14.03.2024"
+    },
+    {
+      "line": 1,
+      "at": 1798240168290,
+      "key": "update",
+      "to": 0,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798240168336,
+      "key": "date",
+      "to": "14.03.2024",
+      "from": "10.11.2021"
+    },
+    {
+      "line": 1,
+      "at": 1798240168337,
+      "key": "profile",
+      "to": 3,
+      "from": 2
+    },
+    {
+      "line": 1,
+      "at": 1798240168365,
+      "key": "update",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798240411985,
+      "key": "update",
+      "to": 3,
+      "from": 1
+    },
+    {
+      "line": 1,
+      "at": 1798240411988,
+      "key": "startable",
+      "to": 1,
+      "from": 0
+    },
+    {
+      "line": 1,
+      "at": 1798240411989,
+      "key": "update",
+      "to": 1,
+      "from": 3
+    }
+  ],
+  "esim": {
+    "modems": {
+      "1": {
+        "state": "ok",
+        "nadInfo": {
+          "smcc": "250",
+          "smnc": "002"
+        },
+        "at": 1798240461352
+      },
+      "2": {
+        "state": "waiting"
+      }
+    },
+    "selector": {
+      "state": "waiting"
+    },
+    "proxy": {
+      "state": "waiting"
+    }
+  },
+  "saved": {
+    "line": 1,
+    "sim": 0,
+    "cs": 1,
+    "ps": 1,
+    "rat": 7,
+    "rssi": 31,
+    "code": "25002",
+    "data": 2,
+    "profile": 3,
+    "update": 1,
+    "date": "14.03.2024",
+    "lsc": 1,
+    "send": 1,
+    "startable": 1,
+    "testOTA": 0,
+    "fStatus": 0,
+    "r360": 1,
+    "finder": 0,
+    "at": 1798225968125
+  },
+  "localization": {
+    "state": "ok",
+    "at": 1798240429672,
+    "download": {
+      "at": 1798240430054,
+      "state": "ok",
+      "status": 4,
+      "nameKind": "empty"
+    },
+    "switch": {
+      "at": 1798240430656,
+      "state": "ok",
+      "status": 0
+    },
+    "dtc": {
+      "at": 1798240431165,
+      "state": "ok",
+      "availability": 255,
+      "matches": []
+    },
+    "info": {
+      "at": 1798240431771,
+      "state": "ok",
+      "availability": 255,
+      "matches": [
+        {
+          "code": "610036",
+          "status": 104
+        },
+        {
+          "code": "B7F314",
+          "status": 40
+        }
+      ]
+    }
+  },
+  "registration": {
+    "b7f314": {
+      "source": "ATM2.info",
+      "filter": "0x0C",
+      "state": "stored",
+      "cycle": "noFailure",
+      "modemCause": "notExposed",
+      "networkLink": "unknown",
+      "snapshotLink": "unknown",
+      "readAt": 1798240431771,
+      "availability": "0xFF",
+      "status": "0x28",
+      "flags": {
+        "testFailed": false,
+        "testFailedThisOperationCycle": false,
+        "pendingDTC": false,
+        "confirmedDTC": true,
+        "testNotCompletedSinceLastClear": false,
+        "testFailedSinceLastClear": true,
+        "testNotCompletedThisOperationCycle": false,
+        "warningIndicatorRequested": false
+      },
+      "referenceFirmware": "018.003.020",
+      "possibleTriggers": [
+        {
+          "domain": "PS",
+          "code": 7,
+          "meaning": "Услуги GPRS запрещены"
+        },
+        {
+          "domain": "PS",
+          "code": 8,
+          "meaning": "Запрещены услуги GPRS и другие услуги"
+        },
+        {
+          "domain": "CS",
+          "code": 2,
+          "meaning": "Абонент не найден в HLR"
+        }
+      ]
+    },
+    "line": 1,
+    "source": "Telephone.registerState",
+    "ims": {
+      "state": "notExposed"
+    },
+    "rejectCause": {
+      "state": "notExposed"
+    },
+    "sms": {
+      "state": "notExposed"
+    },
+    "dlt": {
+      "state": "notExposed"
+    },
+    "cs": 1,
+    "ps": 1,
+    "plmn": "25002",
+    "psFrames": 34,
+    "deniedFrames": 0,
+    "bmw": {
+      "dtc": "03178A",
+      "state": "noMatch",
+      "records": [],
+      "faults": [
+        {
+          "code": "610036",
+          "label": "Сбой регистрации, авиарежим",
+          "status": "0x68",
+          "mask": "0xFF",
+          "flags": [
+            "Подтверждена",
+            "Ошибка после очистки",
+            "Тест не завершён в этом цикле"
+          ]
+        },
+        {
+          "code": "B7F314",
+          "label": "Статус активации SIM",
+          "status": "0x28",
+          "mask": "0xFF",
+          "flags": [
+            "Подтверждена",
+            "Ошибка после очистки"
+          ]
+        }
+      ],
+      "decoded": []
+    },
+    "liveLabels": {
+      "ps": "В сети",
+      "cs": "В сети"
+    },
+    "possibleReasons": {
+      "basis": "B7F314",
+      "firmware": "018.003.020",
+      "ps": [
+        7,
+        8
+      ],
+      "cs": [
+        2
+      ]
+    },
+    "russia": {
+      "line": 1,
+      "memory": "noMatch",
+      "unassigned": 0,
+      "networks": [
+        {
+          "plmn": "25002",
+          "live": {
+            "frames": 34,
+            "psKnown": 34,
+            "psDenied": 0,
+            "psRegistered": 32,
+            "csKnown": 34,
+            "csDenied": 0,
+            "csSos": 1,
+            "csRegistered": 33,
+            "radio": [
+              "LTE"
+            ],
+            "firstAt": 1798223392350,
+            "lastAt": 1798240411989,
+            "minSignal": 20,
+            "maxSignal": 31
+          },
+          "stored": {
+            "knownReasons": 0,
+            "ps": 0,
+            "cs": 0,
+            "unknown": 0,
+            "resets": 0,
+            "records": []
+          },
+          "name": "МегаФон"
+        }
+      ],
+      "home": "250002"
+    }
+  },
+  "ntrm": {
+    "source": "ATM2/NTRM/REG",
+    "catalog": {
+      "state": "matched",
+      "interfaces": 689,
+      "types": 7411
+    },
+    "direct": "noKnownReader",
+    "subscribed": false,
+    "cause": "unknown"
+  },
+  "inbox": {
+    "source": "ATM2",
+    "live": {
+      "state": "notExposed"
+    },
+    "content": {
+      "state": "notExposed"
+    },
+    "mguTrace": {
+      "at": 1798240432444,
+      "state": "ok",
+      "code": 0
+    }
+  },
+  "subscription": {
+    "state": "empty",
+    "at": 1798240431937,
+    "context": {
+      "observedMcc": "250",
+      "cs": 1,
+      "ps": 1,
+      "source": 3,
+      "voiceGate": "compatible",
+      "history": {
+        "frames": 35,
+        "from": 1798222869022,
+        "to": 1798240411989,
+        "fullVoiceSeen": true
+      },
+      "download": 4
+    },
+    "attempts": [
+      {
+        "form": "relative",
+        "method": "getValueJSON",
+        "fields": 5,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "relative",
+        "method": "getValue",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "relative",
+        "method": "getValueJSON",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "root",
+        "method": "getValueJSON",
+        "fields": 5,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "root",
+        "method": "getValue",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "root",
+        "method": "getValueJSON",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "signed",
+        "method": "getValueJSON",
+        "fields": 5,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "signed",
+        "method": "getValue",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "signed",
+        "method": "getValueJSON",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "bmwprov",
+        "method": "getValueJSON",
+        "fields": 5,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "bmwprov",
+        "method": "getValue",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "bmwprov",
+        "method": "getValueJSON",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "jsonPath",
+        "method": "getValueJSON",
+        "fields": 5,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "jsonPath",
+        "method": "getValue",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "jsonPath",
+        "method": "getValueJSON",
+        "fields": 1,
+        "state": "invalidExpression"
+      },
+      {
+        "form": "dot",
+        "method": "getValueJSON",
+        "fields": 5,
+        "state": "empty"
+      },
+      {
+        "form": "dot",
+        "method": "getValue",
+        "fields": 1,
+        "state": "empty"
+      }
+    ],
+    "finishedAt": 1798240431998
+  },
+  "available": {
+    "Telephone1": 4,
+    "Telephone2": 0,
+    "DataCommunication1": 2,
+    "RemoteServices1": 5,
+    "Provisioning1": 5
+  },
+  "history": [
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 3,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798222869022
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "at": 1798223030165
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798223032811
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 0,
+      "ps": 0,
+      "rat": 0,
+      "rssi": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "at": 1798223052925
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 0,
+      "rat": 0,
+      "rssi": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "at": 1798223082628
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 2,
+      "rat": 0,
+      "rssi": 24,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798223082791
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 24,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798223082862
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 24,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798223085096
+    },
+    {
+      "line": 1,
+      "sim": 6,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 24,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798223085610
+    },
+    {
+      "line": 1,
+      "sim": 6,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 25,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798223087958
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 24,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "310170",
+      "at": 1798223375546
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 24,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223376155
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 0,
+      "ps": 0,
+      "rat": 7,
+      "rssi": 25,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223390511
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 0,
+      "ps": 0,
+      "rat": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223390513
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 2,
+      "ps": 0,
+      "rat": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223390849
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 2,
+      "ps": 2,
+      "rat": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223390937
+    },
+    {
+      "line": 1,
+      "sim": 6,
+      "cs": 2,
+      "ps": 2,
+      "rat": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223391435
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 2,
+      "ps": 2,
+      "rat": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223391896
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 2,
+      "ps": 2,
+      "rat": 7,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223392309
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 10,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 25,
+      "code": "25002",
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223392350
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 2,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223405435
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223405505
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223405782
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223406719
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223406729
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223406766
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223498876
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223650161
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223650161
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798223650162
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 24,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798224187070
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 26,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798225832129
+    },
+    {
+      "line": 1,
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "at": 1798226392308
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798226392982
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 0,
+      "ps": 0,
+      "rat": 0,
+      "rssi": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "at": 1798226416495
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 0,
+      "ps": 0,
+      "rat": 0,
+      "rssi": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "at": 1798226421803
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 0,
+      "rat": 0,
+      "rssi": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "at": 1798226447447
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 0,
+      "rssi": 0,
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "at": 1798226447684
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 0,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226447863
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 0,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226450672
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226451529
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226452751
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226452768
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 0,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226452773
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226453185
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226621503
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798226673306
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 25,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798235041482
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 26,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798235126298
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 26,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798235126303
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 26,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798235126305
+    },
+    {
+      "line": 1,
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "at": 1798235632766
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798235633066
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798235635543
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798235635544
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 0,
+      "date": "10.11.2021",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236032252
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "update": 0,
+      "date": "10.11.2021",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236032291
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "update": 0,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236033750
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 0,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236033758
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236033758
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 27,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798236052010
+    },
+    {
+      "line": 1,
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "at": 1798236254829
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236255116
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236257650
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236257653
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "at": 1798236276445
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "update": 0,
+      "date": "10.11.2021",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236278729
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "update": 0,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236278730
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 0,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236278738
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236278739
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 21,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798236284819
+    },
+    {
+      "line": 1,
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "at": 1798236292414
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798236292432
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "update": 0,
+      "date": "10.11.2021",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798240168290
+    },
+    {
+      "line": 1,
+      "profile": 2,
+      "update": 0,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798240168336
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 0,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798240168337
+    },
+    {
+      "line": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "startable": 0,
+      "testOTA": 0,
+      "at": 1798240168365
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 20,
+      "code": "25002",
+      "data": 1,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798240172887
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 20,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798240174196
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 31,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798240386658
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 30,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 0,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798240411985
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 30,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 3,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798240411988
+    },
+    {
+      "line": 1,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 30,
+      "code": "25002",
+      "data": 2,
+      "profile": 3,
+      "update": 1,
+      "date": "14.03.2024",
+      "lsc": 1,
+      "send": 1,
+      "startable": 1,
+      "testOTA": 0,
+      "fStatus": 0,
+      "r360": 1,
+      "finder": 0,
+      "home": "250002",
+      "at": 1798240411989
+    }
+  ],
+  "units": "simEvidence compares selected NAD with ATM data. Codes are MCC + zero-padded MNC. same means equal reported values, not proof of installed hardware. Times measure local reads, not SIM refresh. at = Unix ms. cs/ps = SOME/IP registration states, not network reject causes. code = observed PLMN. home = SMCC + SMNC. events compare known readings by line. notExposed = unavailable through these MGU interfaces. inbox.mguTrace is head unit trace status only. ntrm.catalog compares the local SOME/IP definitions to the reviewed ID7 file. No ATM2 trace was read. registration.bmw records are historical, readAt is query time. registration.b7f314 shows a stored IS entry, supported status bits and possible triggers from reference firmware only. cycle refers to the diagnostic operation cycle. No inferred modem cause or network attribution. Frames count observations, not attempts. russia.live groups by selected line, reported home and PLMN. russia.stored groups ATM records by their own MCC/MNC only, without SIM attribution. Only 17F0=08 counts as denial. 17F1 has no known time zone. 17F4 is raw RSSI. 17F5 is a PRG interpretation, unreliable as a denial domain. info/task are known tags from 17F6/17F7. localization: A0EF download and A0EE switch result codes 0 unknown, 1 running, 2 complete, 3 error, 4 not started, 5 unknown profile, 6 waiting for parking. downloadReadings holds up to 12 successful A0EF reads in this app session. Times are read times. Code 4 also follows resets. nameKind describes the reply only. eraMarker is the literal RUSSIA, other names are withheld. targetMcc is a numeric name only. No download or activation can be inferred from the name. dtc and info are filtered FS and IS records (mask 0x0C). network/fallback/sua are stored snapshots only. cdReason is BMW 17F0, not a modem reject cause. Snapshot PS and CS use PRG codes. NRC is a diagnostic refusal. subscription is the MGU provider view. listMatch compares the returned list to observed line 1 MCC at request time. cacheMatch and download use reads within 5 minutes. voiceGate refers to the voice condition only, not a trigger. fullVoiceSeen covers only logged frames on that MCC. Missing values are unknown. D26E is one cached ATM read (04=active). data = MGU connection. Missing fields are unknown. esim.selector is cSIM only, not a D26E inventory. Profile status 0=enabled, 1=disabled. Indices are local to this list. Proxy and modem are separate sources.",
+  "downloadReadings": [
+    {
+      "at": 1798240430054,
+      "status": 4,
+      "nameKind": "empty"
+    }
+  ],
+  "atmProvisioning": {
+    "at": 1798240443816,
+    "finishedAt": 1798240446249,
+    "state": "ok",
+    "source": "ATM2",
+    "address": "0x61",
+    "originalXmlRead": false,
+    "fieldWidth": 29,
+    "d0ce": {
+      "state": "ok",
+      "idState": "received",
+      "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+      "ecu": "ATM02",
+      "smcc": "250",
+      "smnc": "002",
+      "at": 1798240444822,
+      "tasu": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 164,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 341,
+            "bytes": 164,
+            "uds": 155,
+            "reported": 164,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 343
+      }
+    },
+    "d0d3": {
+      "at": 1798240444114,
+      "state": "ok",
+      "idState": "empty",
+      "status": 0,
+      "writeState": "idle",
+      "tasu": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 59,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 292,
+            "bytes": 59,
+            "uds": 50,
+            "reported": 59,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 294
+      }
+    },
+    "mgu": {
+      "source": "MGU",
+      "ecu": "HU_MGU_HIGHF",
+      "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+      "otaID": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+      "smcc": "250",
+      "smnc": "002",
+      "otaIDState": "received",
+      "provisioningAttributesState": "received",
+      "attributesAt": 1798240433136
+    },
+    "documents": {
+      "ota": "notRead",
+      "das": "notRead",
+      "reason": "noDocumentReaderInReviewedInterface"
+    },
+    "comparison": {
+      "current": "sameField",
+      "ota": "sameField",
+      "tester": "unavailable"
+    },
+    "d25f": {
+      "at": 1798240445573,
+      "state": "ok",
+      "payloadLength": 21,
+      "padded": true,
+      "textLength": 20,
+      "digits": false,
+      "placeholder": false,
+      "tasu": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 33,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 386,
+            "bytes": 33,
+            "uds": 24,
+            "reported": 33,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 389
+      }
+    },
+    "e405": {
+      "state": "ok",
+      "apn": "inactive",
+      "ip": "empty",
+      "at": 1798240446246
+    }
+  },
+  "connectivity": {
+    "at": 1798240461515,
+    "line": 1,
+    "home": "250002",
+    "plmn": "25002",
+    "check": "noValidCertificatesReported",
+    "packetRegistration": 1,
+    "data": 2,
+    "ipSummary": {
+      "ipv4": 0,
+      "ipv6": 2,
+      "empty": 2,
+      "invalid": 0,
+      "declared": {
+        "ipv4": 0,
+        "ipv6": 4,
+        "noConnection": 0,
+        "unknown": 0,
+        "invalid": 0,
+        "mismatch": 0
+      },
+      "v6Scope": {
+        "linkLocal": 0,
+        "uniqueLocal": 0,
+        "loopback": 0,
+        "mapped": 0,
+        "other": 2
+      }
+    },
+    "acm": {
+      "device": "BMW",
+      "connection": "connected",
+      "technology": 8
+    },
+    "publicApn": {
+      "source": "ATM2 E405",
+      "state": "ok",
+      "at": 1798240446246,
+      "apn": "inactive",
+      "ip": "empty"
+    },
+    "serviceApn": "unverified",
+    "routes": {
+      "source": "MGU Provisioning",
+      "runtimeRoutesRead": false,
+      "state": "received",
+      "sourceFormat": "json",
+      "net": 14,
+      "net6": 6,
+      "byFormat": {
+        "json": {
+          "net": 14,
+          "net6": 6
+        },
+        "xml": {
+          "net": 14,
+          "net6": 6
+        }
+      },
+      "disagreement": false,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "gprsHint": {
+        "useFromSim": null,
+        "apnKey": false
+      },
+      "sections": {
+        "modem": "empty",
+        "gprs": "empty",
+        "dns": "empty",
+        "proxy": "empty"
+      },
+      "analysis": {
+        "source": "MGU Provisioning",
+        "runtimeRoutesRead": false,
+        "byFormat": {
+          "xml": {
+            "net": {
+              "total": 14,
+              "recognized": 14,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 3,
+              "subnets": 11,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "24": 9,
+                "26": 1,
+                "29": 1,
+                "32": 3
+              }
+            },
+            "net6": {
+              "total": 6,
+              "recognized": 6,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 0,
+              "subnets": 6,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "48": 6
+              }
+            }
+          },
+          "json": {
+            "net": {
+              "total": 14,
+              "recognized": 14,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 3,
+              "subnets": 11,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "24": 9,
+                "26": 1,
+                "29": 1,
+                "32": 3
+              }
+            },
+            "net6": {
+              "total": 6,
+              "recognized": 6,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 0,
+              "subnets": 6,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "48": 6
+              }
+            }
+          },
+          "map": {}
+        },
+        "conflicts": [],
+        "net": {
+          "total": 14,
+          "recognized": 14,
+          "unknown": 0,
+          "wrongFamily": 0,
+          "nonCanonical": 0,
+          "hosts": 3,
+          "subnets": 11,
+          "defaults": 0,
+          "duplicates": 0,
+          "prefixes": {
+            "24": 9,
+            "26": 1,
+            "29": 1,
+            "32": 3
+          }
+        },
+        "netFormat": "json",
+        "net6": {
+          "total": 6,
+          "recognized": 6,
+          "unknown": 0,
+          "wrongFamily": 0,
+          "nonCanonical": 0,
+          "hosts": 0,
+          "subnets": 6,
+          "defaults": 0,
+          "duplicates": 0,
+          "prefixes": {
+            "48": 6
+          }
+        },
+        "net6Format": "json"
+      }
+    },
+    "backend": {
+      "reachability": "unverified",
+      "activeProbe": false,
+      "remoteServices": "unverified",
+      "certificatesPresent": false,
+      "update": 1,
+      "startable": 1,
+      "updateHistory": [
+        {
+          "state": 1,
+          "at": 1798240386658
+        },
+        {
+          "state": 3,
+          "at": 1798240411988
+        },
+        {
+          "state": 1,
+          "at": 1798240411989
+        }
+      ],
+      "storedIssues": [],
+      "snapshotRead": "notRead",
+      "snapshotReason": "noMatchingDtc",
+      "lastStateCall": {
+        "permission": 1,
+        "send": 1,
+        "fStatus": 0
+      }
+    },
+    "traffic": {
+      "source": "ACM.getTransferCount",
+      "before": {
+        "state": "ok",
+        "bmw": {
+          "records": 1,
+          "rx": 331786418,
+          "tx": 251898051
+        },
+        "at": 1798240428923
+      },
+      "after": {
+        "state": "ok",
+        "bmw": {
+          "records": 1,
+          "rx": 331786418,
+          "tx": 251898051
+        },
+        "at": 1798240461018
+      },
+      "scope": "deviceTotals",
+      "bmw": {
+        "state": "difference",
+        "receivedBytes": 0,
+        "sentBytes": 0
+      }
+    },
+    "backendDiagnostics": {
+      "source": "MGU",
+      "startedAt": 1798240428708,
+      "certificateCheck": {
+        "at": 1798240428939,
+        "state": "ok",
+        "checks": {
+          "CERTIFICATES": 0,
+          "BINDINGS": 0,
+          "OTHER_BINDINGS": 0,
+          "ONLINE_CERTIFICATES": 0,
+          "ONLINE_BINDINGS": 0
+        },
+        "countRaw": 5
+      },
+      "http": {
+        "source": "DUMM.transferFinished",
+        "instance": "1",
+        "selective": true,
+        "state": "subscribed",
+        "total": 1,
+        "invalid": 0,
+        "errors": {
+          "TIMEOUT": 1
+        },
+        "classes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "recent": [
+          {
+            "at": 1798240437988,
+            "http": null,
+            "result": "TIMEOUT"
+          }
+        ]
+      },
+      "dns": {
+        "target": "www.bmw.com",
+        "source": "MGU.lookup",
+        "startedAt": 1798240428713,
+        "timeoutMs": 10000,
+        "intervalMs": 1000,
+        "rounds": 3,
+        "families": {
+          "ipv4": {
+            "attempts": [
+              {
+                "round": 1,
+                "at": 1798240428713,
+                "elapsedMs": 10002,
+                "state": "timeout"
+              },
+              {
+                "round": 2,
+                "at": 1798240439719,
+                "elapsedMs": 10000,
+                "state": "timeout"
+              },
+              {
+                "round": 3,
+                "at": 1798240450719,
+                "elapsedMs": 10001,
+                "state": "timeout"
+              }
+            ],
+            "successes": 0,
+            "timeouts": 3,
+            "state": "timeout"
+          },
+          "ipv6": {
+            "attempts": [
+              {
+                "round": 1,
+                "at": 1798240428714,
+                "elapsedMs": 10002,
+                "state": "timeout"
+              },
+              {
+                "round": 2,
+                "at": 1798240439719,
+                "elapsedMs": 10000,
+                "state": "timeout"
+              },
+              {
+                "round": 3,
+                "at": 1798240450720,
+                "elapsedMs": 10000,
+                "state": "timeout"
+              }
+            ],
+            "successes": 0,
+            "timeouts": 3,
+            "state": "timeout"
+          }
+        },
+        "at": 1798240460721,
+        "ipv4": false,
+        "ipv6": false,
+        "state": "timeout"
+      },
+      "finishedAt": 1798240461518,
+      "necema": {
+        "validBackendCertificatesPresent": false,
+        "validType1BindingsPresent": true
+      },
+      "ipSummary": {
+        "ipv4": 0,
+        "ipv6": 2,
+        "empty": 2,
+        "invalid": 0,
+        "declared": {
+          "ipv4": 0,
+          "ipv6": 4,
+          "noConnection": 0,
+          "unknown": 0,
+          "invalid": 0,
+          "mismatch": 0
+        },
+        "v6Scope": {
+          "linkLocal": 0,
+          "uniqueLocal": 0,
+          "loopback": 0,
+          "mapped": 0,
+          "other": 2
+        }
+      },
+      "provisioning": {
+        "source": "MGU Provisioning",
+        "conflicts": [],
+        "necema": {
+          "hub": "North America",
+          "rootRegion": "NA",
+          "be_crl_url_hub": "http",
+          "be_crl_url_root": "http",
+          "be_crl_url_rsu": "http",
+          "be_crl_url_tls": "http",
+          "bocs_url": "https",
+          "hub_cert_url": "https"
+        },
+        "prov": {
+          "proxy_cfg_url": "empty",
+          "url": "empty"
+        },
+        "routing_table": {
+          "netDefault": "notObserved",
+          "net6Default": "notObserved"
+        },
+        "dumm": {
+          "proxy_cfg_url": "empty"
+        }
+      },
+      "updates": {
+        "windowHours": 24,
+        "observations": [
+          {
+            "at": 1798223376155,
+            "state": 1,
+            "channel": 0,
+            "ps": 2
+          },
+          {
+            "at": 1798223650161,
+            "state": 3,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798223650162,
+            "state": 1,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798226447863,
+            "state": 1,
+            "channel": 0,
+            "ps": 1
+          },
+          {
+            "at": 1798235126298,
+            "state": 3,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798235126305,
+            "state": 1,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798236052010,
+            "state": 1,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798236284819,
+            "state": 1,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798240172887,
+            "state": 1,
+            "channel": 1,
+            "ps": 1
+          },
+          {
+            "at": 1798240411985,
+            "state": 3,
+            "channel": 2,
+            "ps": 1
+          },
+          {
+            "at": 1798240411989,
+            "state": 1,
+            "channel": 2,
+            "ps": 1
+          }
+        ],
+        "failureSeen": true,
+        "lastFailure": {
+          "at": 1798240411985,
+          "state": 3,
+          "channel": 2,
+          "ps": 1
+        }
+      },
+      "atm2": {
+        "source": "ATM2 03178A / 17F0",
+        "snapshotRead": "notRead",
+        "snapshotReason": "noMatchingDtc",
+        "httpAndSslRecords": []
+      },
+      "routes": {
+        "source": "MGU Provisioning",
+        "net": 14,
+        "net6": 6,
+        "state": "received",
+        "disagreement": false,
+        "analysis": {
+          "source": "MGU Provisioning",
+          "runtimeRoutesRead": false,
+          "byFormat": {
+            "xml": {
+              "net": {
+                "total": 14,
+                "recognized": 14,
+                "unknown": 0,
+                "wrongFamily": 0,
+                "nonCanonical": 0,
+                "hosts": 3,
+                "subnets": 11,
+                "defaults": 0,
+                "duplicates": 0,
+                "prefixes": {
+                  "24": 9,
+                  "26": 1,
+                  "29": 1,
+                  "32": 3
+                }
+              },
+              "net6": {
+                "total": 6,
+                "recognized": 6,
+                "unknown": 0,
+                "wrongFamily": 0,
+                "nonCanonical": 0,
+                "hosts": 0,
+                "subnets": 6,
+                "defaults": 0,
+                "duplicates": 0,
+                "prefixes": {
+                  "48": 6
+                }
+              }
+            },
+            "json": {
+              "net": {
+                "total": 14,
+                "recognized": 14,
+                "unknown": 0,
+                "wrongFamily": 0,
+                "nonCanonical": 0,
+                "hosts": 3,
+                "subnets": 11,
+                "defaults": 0,
+                "duplicates": 0,
+                "prefixes": {
+                  "24": 9,
+                  "26": 1,
+                  "29": 1,
+                  "32": 3
+                }
+              },
+              "net6": {
+                "total": 6,
+                "recognized": 6,
+                "unknown": 0,
+                "wrongFamily": 0,
+                "nonCanonical": 0,
+                "hosts": 0,
+                "subnets": 6,
+                "defaults": 0,
+                "duplicates": 0,
+                "prefixes": {
+                  "48": 6
+                }
+              }
+            },
+            "map": {}
+          },
+          "conflicts": [],
+          "net": {
+            "total": 14,
+            "recognized": 14,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 3,
+            "subnets": 11,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "24": 9,
+              "26": 1,
+              "29": 1,
+              "32": 3
+            }
+          },
+          "netFormat": "json",
+          "net6": {
+            "total": 6,
+            "recognized": 6,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 0,
+            "subnets": 6,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "48": 6
+            }
+          },
+          "net6Format": "json"
+        },
+        "comparison": {
+          "source": "MGU Provisioning",
+          "state": "baseline",
+          "previous": null,
+          "current": {
+            "at": 1798240461515,
+            "net": 14,
+            "net6": 6,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          }
+        }
+      },
+      "coverage": {
+        "myBMW": "unverified",
+        "tls": "unverified",
+        "runtimeRoutes": "unverified",
+        "dnsPath": "unverified"
+      },
+      "timeline": {
+        "source": "MGU Provisioning",
+        "limit": 64,
+        "events": [
+          {
+            "kind": "initial",
+            "at": 1798222869022,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798222869022,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798223030165,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798223030165,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798223375546,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798223375546,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798223406729,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798223406766,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798223498876,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798223498876,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798223650161,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798223650161,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "failure",
+            "at": 1798223650161,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798223650161,
+            "profile": 3,
+            "update": 3,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798224187070,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798224187070,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798225832129,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798225832129,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798226392308,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798226392308,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798226452768,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798226452773,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798226621503,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798226621503,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798226673306,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798226673306,
+            "profile": 3,
+            "update": 1,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798235041482,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798235041482,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798235126298,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798235126298,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "failure",
+            "at": 1798235126298,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798235126303,
+            "profile": 3,
+            "update": 3,
+            "startable": 1,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798235632766,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798235632766,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "failure",
+            "at": 1798235635543,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "initial",
+            "at": 1798236032252,
+            "profile": 3,
+            "update": 0,
+            "startable": 0,
+            "date": "10.11.2021",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798236032252,
+            "profile": 3,
+            "update": 0,
+            "startable": 0,
+            "date": "10.11.2021",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "switch",
+            "at": 1798236032291,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "10.11.2021",
+            "from": 3,
+            "inferred": true,
+            "source": "DAS",
+            "fromSource": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798236033750,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "14.03.2024",
+            "previousDate": "10.11.2021",
+            "inferred": true,
+            "source": "DAS"
+          },
+          {
+            "kind": "switch",
+            "at": 1798236033758,
+            "profile": 3,
+            "update": 0,
+            "startable": 0,
+            "date": "14.03.2024",
+            "from": 2,
+            "inferred": true,
+            "source": "OTA",
+            "fromSource": "DAS"
+          },
+          {
+            "kind": "initial",
+            "at": 1798236254829,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798236254829,
+            "profile": 3,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "failure",
+            "at": 1798236257650,
+            "profile": 3,
+            "update": 3,
+            "startable": 0,
+            "date": "14.03.2024",
+            "inferred": true,
+            "source": "OTA"
+          },
+          {
+            "kind": "switch",
+            "at": 1798236276445,
+            "profile": 2,
+            "update": 1,
+            "startable": 0,
+            "date": "14.03.2024",
+            "from": 3,
+            "inferred": true,
+            "source": "DAS",
+            "fromSource": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798236278729,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "10.11.2021",
+            "previousDate": "14.03.2024",
+            "inferred": true,
+            "source": "DAS"
+          },
+          {
+            "kind": "date",
+            "at": 1798236278730,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "14.03.2024",
+            "previousDate": "10.11.2021",
+            "inferred": true,
+            "source": "DAS"
+          },
+          {
+            "kind": "switch",
+            "at": 1798236278738,
+            "profile": 3,
+            "update": 0,
+            "startable": 0,
+            "date": "14.03.2024",
+            "from": 2,
+            "inferred": true,
+            "source": "OTA",
+            "fromSource": "DAS"
+          },
+          {
+            "kind": "initial",
+            "at": 1798240168290,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "10.11.2021",
+            "inferred": true,
+            "source": "DAS"
+          },
+          {
+            "kind": "date",
+            "at": 1798240168290,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "10.11.2021",
+            "inferred": true,
+            "source": "DAS"
+          },
+          {
+            "kind": "date",
+            "at": 1798240168336,
+            "profile": 2,
+            "update": 0,
+            "startable": 0,
+            "date": "14.03.2024",
+            "previousDate": "10.11.2021",
+            "inferred": true,
+            "source": "DAS"
+          },
+          {
+            "kind": "switch",
+            "at": 1798240168337,
+            "profile": 3,
+            "update": 0,
+            "startable": 0,
+            "date": "14.03.2024",
+            "from": 2,
+            "inferred": true,
+            "source": "OTA",
+            "fromSource": "DAS"
+          },
+          {
+            "kind": "initial",
+            "at": 1798240386548,
+            "profile": 3,
+            "source": "OTA"
+          },
+          {
+            "kind": "date",
+            "at": 1798240386641,
+            "profile": 3,
+            "update": 1,
+            "date": "14.03.2024",
+            "source": "OTA"
+          },
+          {
+            "kind": "failure",
+            "at": 1798240411985,
+            "profile": 3,
+            "update": 3,
+            "date": "14.03.2024",
+            "startable": 0,
+            "source": "OTA"
+          },
+          {
+            "kind": "availability",
+            "at": 1798240411988,
+            "profile": 3,
+            "update": 3,
+            "date": "14.03.2024",
+            "startable": 1,
+            "source": "OTA"
+          }
+        ],
+        "switches": 0,
+        "lastFailure": {
+          "kind": "failure",
+          "at": 1798240411985,
+          "profile": 3,
+          "update": 3,
+          "date": "14.03.2024",
+          "startable": 0,
+          "source": "OTA"
+        },
+        "saveFailed": false
+      }
+    }
+  },
+  "statusLesen": {
+    "source": "ATM2 / InternalTasu",
+    "target": "0x61",
+    "protocol": "UDS 0x22",
+    "tool32Executed": false,
+    "privateData": false,
+    "jobStatusSource": "ATM Link / UDS, not EDIABAS",
+    "resultNote": "RES_* unavailable over InternalTasu. STAT fields decoded locally. Byte offsets start at UDS SID (0).",
+    "jobs": {
+      "D0D3": {
+        "argument": "ID;0xD0D3",
+        "at": 1798240444114,
+        "state": "ok",
+        "_REQUEST": "22 D0 D3",
+        "_RESPONSE": null,
+        "responseBytes": 50,
+        "responseState": "private",
+        "JOB_STATUS": "POSITIVE",
+        "RES": null,
+        "STAT": {
+          "STAT_VIN_TEXT": "[redacted]",
+          "STAT_CURRENT_PROV_ID_TEXT": "[redacted]",
+          "STAT_PROVISIONING": 0
+        },
+        "layout": [
+          {
+            "name": "STAT_VIN_TEXT",
+            "offset": 3,
+            "bytes": 17
+          },
+          {
+            "name": "STAT_CURRENT_PROV_ID_TEXT",
+            "offset": 20,
+            "bytes": 29
+          },
+          {
+            "name": "STAT_PROVISIONING",
+            "offset": 49,
+            "bytes": 1
+          }
+        ],
+        "transport": {
+          "events": 1,
+          "pending": 0,
+          "transportPending": 0,
+          "shortFrames": 0,
+          "extraBytes": 0,
+          "other": 0,
+          "invalid": 0,
+          "complete": 1,
+          "maxBytes": 59,
+          "omitted": 0,
+          "samples": [
+            {
+              "ms": 292,
+              "bytes": 59,
+              "uds": 50,
+              "reported": 59,
+              "lengthBasis": "frame",
+              "kind": "positive"
+            }
+          ],
+          "elapsedMs": 294
+        }
+      },
+      "D0CE": {
+        "argument": "ID;0xD0CE",
+        "at": 1798240444822,
+        "state": "ok",
+        "_REQUEST": "22 D0 CE",
+        "_RESPONSE": null,
+        "responseBytes": 155,
+        "responseState": "private",
+        "JOB_STATUS": "POSITIVE",
+        "RES": null,
+        "STAT": {
+          "STAT_VIN_TEXT": "[redacted]",
+          "STAT_CURRENT_PROV_ID_TEXT": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+          "STAT_SMCC_TEXT": "250",
+          "STAT_SMNC_TEXT": "002",
+          "STAT_ECU_TEXT": "ATM02",
+          "STAT_HW_PU_TEXT": "[redacted]",
+          "STAT_SW_PU_TEXT": "[redacted]",
+          "STAT_SW_VERSION_TEXT": "[redacted]",
+          "STAT_EUICC_ID_TEXT": "[redacted]",
+          "STAT_ICC_ID_TEXT": "[redacted]",
+          "STAT_IMEI_TEXT": "[redacted]",
+          "STAT_SERIAL_NUMBER_TEXT": "[redacted]",
+          "STAT_HMI_VERSION": 255
+        },
+        "layout": [
+          {
+            "name": "STAT_VIN_TEXT",
+            "offset": 3,
+            "bytes": 17
+          },
+          {
+            "name": "STAT_CURRENT_PROV_ID_TEXT",
+            "offset": 20,
+            "bytes": 29
+          },
+          {
+            "name": "STAT_SMCC_TEXT",
+            "offset": 49,
+            "bytes": 3
+          },
+          {
+            "name": "STAT_SMNC_TEXT",
+            "offset": 52,
+            "bytes": 3
+          },
+          {
+            "name": "STAT_ECU_TEXT",
+            "offset": 55,
+            "bytes": 5
+          },
+          {
+            "name": "STAT_HW_PU_TEXT",
+            "offset": 61,
+            "bytes": 5
+          },
+          {
+            "name": "STAT_SW_PU_TEXT",
+            "offset": 67,
+            "bytes": 5
+          },
+          {
+            "name": "STAT_SW_VERSION_TEXT",
+            "offset": 73,
+            "bytes": 11
+          },
+          {
+            "name": "STAT_EUICC_ID_TEXT",
+            "offset": 85,
+            "bytes": 20
+          },
+          {
+            "name": "STAT_ICC_ID_TEXT",
+            "offset": 106,
+            "bytes": 20
+          },
+          {
+            "name": "STAT_IMEI_TEXT",
+            "offset": 127,
+            "bytes": 15
+          },
+          {
+            "name": "STAT_SERIAL_NUMBER_TEXT",
+            "offset": 143,
+            "bytes": 10
+          },
+          {
+            "name": "STAT_HMI_VERSION",
+            "offset": 154,
+            "bytes": 1
+          }
+        ],
+        "transport": {
+          "events": 1,
+          "pending": 0,
+          "transportPending": 0,
+          "shortFrames": 0,
+          "extraBytes": 0,
+          "other": 0,
+          "invalid": 0,
+          "complete": 1,
+          "maxBytes": 164,
+          "omitted": 0,
+          "samples": [
+            {
+              "ms": 341,
+              "bytes": 164,
+              "uds": 155,
+              "reported": 164,
+              "lengthBasis": "frame",
+              "kind": "positive"
+            }
+          ],
+          "elapsedMs": 343
+        }
+      },
+      "D26E": {
+        "argument": "ID;0xD26E",
+        "at": 1798240429256,
+        "state": "unavailable",
+        "_REQUEST": "22 D2 6E",
+        "_RESPONSE": null,
+        "responseBytes": 93,
+        "responseState": "private",
+        "JOB_STATUS": "POSITIVE",
+        "RES": null,
+        "STAT": {},
+        "layout": [],
+        "profiles": [],
+        "transport": {
+          "events": 1,
+          "pending": 0,
+          "transportPending": 0,
+          "shortFrames": 0,
+          "extraBytes": 0,
+          "other": 0,
+          "invalid": 0,
+          "complete": 1,
+          "maxBytes": 102,
+          "omitted": 0,
+          "samples": [
+            {
+              "ms": 304,
+              "bytes": 102,
+              "uds": 93,
+              "reported": 102,
+              "lengthBasis": "frame",
+              "kind": "positive"
+            }
+          ],
+          "elapsedMs": 315
+        }
+      },
+      "D25F": {
+        "argument": "ID;0xD25F",
+        "at": 1798240445573,
+        "state": "ok",
+        "_REQUEST": "22 D2 5F",
+        "_RESPONSE": null,
+        "responseBytes": 24,
+        "responseState": "private",
+        "JOB_STATUS": "POSITIVE",
+        "RES": null,
+        "STAT": {
+          "STAT_EUICC_ID_TEXT": "[redacted]"
+        },
+        "layout": [
+          {
+            "name": "STAT_EUICC_ID_TEXT",
+            "offset": 3,
+            "bytes": 20
+          }
+        ],
+        "euicc": {
+          "padded": true,
+          "digits": false,
+          "placeholder": false,
+          "textLength": 20
+        },
+        "transport": {
+          "events": 1,
+          "pending": 0,
+          "transportPending": 0,
+          "shortFrames": 0,
+          "extraBytes": 0,
+          "other": 0,
+          "invalid": 0,
+          "complete": 1,
+          "maxBytes": 33,
+          "omitted": 0,
+          "samples": [
+            {
+              "ms": 386,
+              "bytes": 33,
+              "uds": 24,
+              "reported": 33,
+              "lengthBasis": "frame",
+              "kind": "positive"
+            }
+          ],
+          "elapsedMs": 389
+        }
+      }
+    },
+    "network310170": {
+      "seenIn": [],
+      "codes": {
+        "subscriber": "250002",
+        "nad": "250002",
+        "d0ce": "250002",
+        "mgu": "250002"
+      },
+      "active": "unavailable",
+      "activeSlot": null,
+      "commonSource": "NAD and D0CE use NetworkRegistrationDataset",
+      "physicalSim": "unverified"
+    }
+  },
+  "collection": {
+    "mode": "automatic",
+    "scope": "maximum",
+    "dnsRequested": true,
+    "startedAt": 1798240428699,
+    "finishedAt": 1798240461515,
+    "line": 1,
+    "state": "partial",
+    "ok": 4,
+    "total": 7,
+    "steps": {
+      "network": "ok",
+      "d26e": "unavailable",
+      "localization": "ok",
+      "subscription": "empty",
+      "mguTrace": "ok",
+      "provisioning": "partial",
+      "atmProvisioning": "ok"
+    }
+  },
+  "provisioning": {
+    "state": "partial",
+    "at": 1798240433094,
+    "source": "MGU",
+    "filtered": true,
+    "originalDocument": false,
+    "enumeration": "knownSectionsOnly",
+    "known": 53,
+    "received": 15,
+    "redacted": 230,
+    "formats": {
+      "xml": true,
+      "json": true,
+      "map": true
+    },
+    "metadata": {
+      "otaID": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+      "otaIDState": "received",
+      "attributesAt": 1798240433136,
+      "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+      "ecu": "HU_MGU_HIGHF",
+      "smcc": "250",
+      "smnc": "002",
+      "provisioningAttributesState": "received"
+    },
+    "groups": [
+      {
+        "first": 0,
+        "count": 40,
+        "filter": "sent",
+        "expressions": 35,
+        "query": "answered"
+      },
+      {
+        "first": 40,
+        "count": 13,
+        "filter": "sent",
+        "expressions": 3,
+        "query": "answered"
+      }
+    ],
+    "sections": {
+      "subscription_settings": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "modem": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "volte": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "gprs": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "proxy": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "joynr": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 6,
+        "kept": 6
+      },
+      "necema": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 16,
+        "kept": 0
+      },
+      "eCallLog": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "eCallAudio": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "satelic": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "EraGlonass": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "encryption": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "lsc": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "lsc_otd": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "QoS_settings": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_door_unlock": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_door_lock": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "vehicle_finder": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_climate_timer": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_climate_now": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_light_flash": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_horn_blow": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_charging_profile": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_360": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_engine_start": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_valet_mode_control": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "remote_observer": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "pinguin": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 5,
+        "kept": 3
+      },
+      "carsharing_service": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "gps_xtra": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "mqtt_bridge": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "secure_time": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 5,
+        "kept": 1
+      },
+      "ecall": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "push": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "wifi": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "smart_connectivity_map": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "rtm": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "rs_play_protection": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "ews": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 3,
+        "kept": 7
+      },
+      "wakeup_via_sos_button": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "firewall": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "dns": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "Firewall_Log": {
+        "state": "empty",
+        "query": "empty"
+      },
+      "prov": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 4,
+        "kept": 2
+      },
+      "trigger_service": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 4,
+        "kept": 4
+      },
+      "main_app": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 88,
+        "kept": 2
+      },
+      "routing_table": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 40,
+        "kept": 0
+      },
+      "x_call": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 29,
+        "kept": 39
+      },
+      "ts_diagnostic_service": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 6,
+        "kept": 2
+      },
+      "oapcontroller": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 5,
+        "kept": 17
+      },
+      "oap-cdc-2018": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 8,
+        "kept": 2
+      },
+      "cdc_jobmanager": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 5,
+        "kept": 1
+      },
+      "dumm": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "xmlSource": "xml",
+        "jsonSource": "json",
+        "redacted": 6,
+        "kept": 24
+      }
+    },
+    "finishedAt": 1798240443716,
+    "stop": "complete",
+    "knownReceived": 15,
+    "usable": 14,
+    "diagnostics": {
+      "source": "MGU",
+      "counts": {
+        "received": 15,
+        "empty": 38,
+        "noResponse": 0,
+        "other": 0
+      },
+      "formatsBySection": {
+        "prov": {
+          "state": "received",
+          "xml": "received",
+          "json": "received",
+          "map": "received",
+          "query": "notRun"
+        },
+        "trigger_service": {
+          "state": "received",
+          "xml": "received",
+          "json": "received",
+          "map": "received",
+          "query": "notRun"
+        }
+      },
+      "prov": {
+        "ota_reception_mode": {
+          "state": "received",
+          "sources": [
+            "xml",
+            "json",
+            "map"
+          ],
+          "value": "joynr"
+        }
+      },
+      "trigger_service": {
+        "enabled": {
+          "state": "received",
+          "sources": [
+            "xml"
+          ],
+          "value": true
+        },
+        "allowed": {
+          "state": "received",
+          "sources": [
+            "xml"
+          ],
+          "value": true
+        },
+        "appStartType": {
+          "state": "received",
+          "sources": [
+            "xml"
+          ],
+          "value": "autostart"
+        },
+        "userLoginRequired": {
+          "state": "received",
+          "sources": [
+            "xml"
+          ],
+          "value": false
+        }
+      },
+      "ProvisioningTelematicECU": {
+        "serviceId": 45212,
+        "instance": "1",
+        "state": "notSeen",
+        "methodCalled": false
+      }
+    },
+    "networkHints": {
+      "source": "MGU Provisioning",
+      "conflicts": [],
+      "necema": {
+        "hub": "North America",
+        "rootRegion": "NA",
+        "be_crl_url_hub": "http",
+        "be_crl_url_root": "http",
+        "be_crl_url_rsu": "http",
+        "be_crl_url_tls": "http",
+        "bocs_url": "https",
+        "hub_cert_url": "https"
+      },
+      "prov": {
+        "proxy_cfg_url": "empty",
+        "url": "empty"
+      },
+      "routing_table": {
+        "netDefault": "notObserved",
+        "net6Default": "notObserved"
+      },
+      "dumm": {
+        "proxy_cfg_url": "empty"
+      }
+    },
+    "routes": {
+      "source": "MGU Provisioning",
+      "runtimeRoutesRead": false,
+      "state": "received",
+      "sourceFormat": "json",
+      "net": 14,
+      "net6": 6,
+      "byFormat": {
+        "json": {
+          "net": 14,
+          "net6": 6
+        },
+        "xml": {
+          "net": 14,
+          "net6": 6
+        }
+      },
+      "disagreement": false,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "gprsHint": {
+        "useFromSim": null,
+        "apnKey": false
+      },
+      "sections": {
+        "modem": "empty",
+        "gprs": "empty",
+        "dns": "empty",
+        "proxy": "empty"
+      },
+      "analysis": {
+        "source": "MGU Provisioning",
+        "runtimeRoutesRead": false,
+        "byFormat": {
+          "xml": {
+            "net": {
+              "total": 14,
+              "recognized": 14,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 3,
+              "subnets": 11,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "24": 9,
+                "26": 1,
+                "29": 1,
+                "32": 3
+              }
+            },
+            "net6": {
+              "total": 6,
+              "recognized": 6,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 0,
+              "subnets": 6,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "48": 6
+              }
+            }
+          },
+          "json": {
+            "net": {
+              "total": 14,
+              "recognized": 14,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 3,
+              "subnets": 11,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "24": 9,
+                "26": 1,
+                "29": 1,
+                "32": 3
+              }
+            },
+            "net6": {
+              "total": 6,
+              "recognized": 6,
+              "unknown": 0,
+              "wrongFamily": 0,
+              "nonCanonical": 0,
+              "hosts": 0,
+              "subnets": 6,
+              "defaults": 0,
+              "duplicates": 0,
+              "prefixes": {
+                "48": 6
+              }
+            }
+          },
+          "map": {}
+        },
+        "conflicts": [],
+        "net": {
+          "total": 14,
+          "recognized": 14,
+          "unknown": 0,
+          "wrongFamily": 0,
+          "nonCanonical": 0,
+          "hosts": 3,
+          "subnets": 11,
+          "defaults": 0,
+          "duplicates": 0,
+          "prefixes": {
+            "24": 9,
+            "26": 1,
+            "29": 1,
+            "32": 3
+          }
+        },
+        "netFormat": "json",
+        "net6": {
+          "total": 6,
+          "recognized": 6,
+          "unknown": 0,
+          "wrongFamily": 0,
+          "nonCanonical": 0,
+          "hosts": 0,
+          "subnets": 6,
+          "defaults": 0,
+          "duplicates": 0,
+          "prefixes": {
+            "48": 6
+          }
+        },
+        "net6Format": "json"
+      }
+    }
+  },
+  "radioLines": [
+    {
+      "line": 1,
+      "fields": 4,
+      "sim": 0,
+      "cs": 1,
+      "ps": 1,
+      "rat": 7,
+      "rssi": 28,
+      "code": "25002",
+      "home": "250002"
+    },
+    {
+      "line": 2,
+      "fields": 0
+    }
+  ]
+}
