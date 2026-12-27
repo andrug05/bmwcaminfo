@@ -1,0 +1,283 @@
+{
+  "source": "ATM2 / InternalTasu",
+  "target": "0x61",
+  "protocol": "UDS 0x22",
+  "tool32Executed": false,
+  "privateData": true,
+  "jobStatusSource": "ATM Link / UDS, not EDIABAS",
+  "resultNote": "RES_* unavailable over InternalTasu. STAT fields decoded locally. Byte offsets start at UDS SID (0).",
+  "jobs": {
+    "D0D3": {
+      "argument": "ID;0xD0D3",
+      "at": 1798378721911,
+      "state": "ok",
+      "_REQUEST": "22 D0 D3",
+      "_RESPONSE": "62 D0 D3 35 55 58 54 41 36 43 30 32 4D 39 48 30 30 36 34 36 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00",
+      "responseBytes": 50,
+      "responseState": "included",
+      "JOB_STATUS": "POSITIVE",
+      "RES": null,
+      "STAT": {
+        "STAT_VIN_TEXT": "5UXTA6C02M9H00646",
+        "STAT_CURRENT_PROV_ID_TEXT": "                             ",
+        "STAT_PROVISIONING": 0
+      },
+      "layout": [
+        {
+          "name": "STAT_VIN_TEXT",
+          "offset": 3,
+          "bytes": 17
+        },
+        {
+          "name": "STAT_CURRENT_PROV_ID_TEXT",
+          "offset": 20,
+          "bytes": 29
+        },
+        {
+          "name": "STAT_PROVISIONING",
+          "offset": 49,
+          "bytes": 1
+        }
+      ],
+      "transport": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 59,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 145,
+            "bytes": 59,
+            "uds": 50,
+            "reported": 59,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 145
+      }
+    },
+    "D0CE": {
+      "argument": "ID;0xD0CE",
+      "at": 1798378722519,
+      "state": "ok",
+      "_REQUEST": "22 D0 CE",
+      "_RESPONSE": "62 D0 CE 35 55 58 54 41 36 43 30 32 4D 39 48 30 30 36 34 36 39 39 30 66 36 65 63 65 2D 38 65 62 35 2D 34 63 61 35 2D 39 62 33 36 2D 34 63 34 61 61 32 35 30 30 30 32 41 54 4D 30 32 00 31 38 2D 31 31 00 32 33 2D 30 37 00 30 31 36 2E 30 30 32 2E 30 32 30 00 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 00 38 39 37 30 31 30 32 37 30 32 35 30 30 39 31 37 38 38 66 20 00 33 35 37 34 33 33 30 39 33 32 38 31 36 36 37 00 31 30 30 31 33 34 37 39 33 37 00 FF",
+      "responseBytes": 155,
+      "responseState": "included",
+      "JOB_STATUS": "POSITIVE",
+      "RES": null,
+      "STAT": {
+        "STAT_VIN_TEXT": "5UXTA6C02M9H00646",
+        "STAT_CURRENT_PROV_ID_TEXT": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+        "STAT_SMCC_TEXT": "250",
+        "STAT_SMNC_TEXT": "002",
+        "STAT_ECU_TEXT": "ATM02",
+        "STAT_HW_PU_TEXT": "18-11",
+        "STAT_SW_PU_TEXT": "23-07",
+        "STAT_SW_VERSION_TEXT": "016.002.020",
+        "STAT_EUICC_ID_TEXT": "00000000000000000000",
+        "STAT_ICC_ID_TEXT": "897010270250091788f ",
+        "STAT_IMEI_TEXT": "357433093281667",
+        "STAT_SERIAL_NUMBER_TEXT": "1001347937",
+        "STAT_HMI_VERSION": 255
+      },
+      "layout": [
+        {
+          "name": "STAT_VIN_TEXT",
+          "offset": 3,
+          "bytes": 17
+        },
+        {
+          "name": "STAT_CURRENT_PROV_ID_TEXT",
+          "offset": 20,
+          "bytes": 29
+        },
+        {
+          "name": "STAT_SMCC_TEXT",
+          "offset": 49,
+          "bytes": 3
+        },
+        {
+          "name": "STAT_SMNC_TEXT",
+          "offset": 52,
+          "bytes": 3
+        },
+        {
+          "name": "STAT_ECU_TEXT",
+          "offset": 55,
+          "bytes": 5
+        },
+        {
+          "name": "STAT_HW_PU_TEXT",
+          "offset": 61,
+          "bytes": 5
+        },
+        {
+          "name": "STAT_SW_PU_TEXT",
+          "offset": 67,
+          "bytes": 5
+        },
+        {
+          "name": "STAT_SW_VERSION_TEXT",
+          "offset": 73,
+          "bytes": 11
+        },
+        {
+          "name": "STAT_EUICC_ID_TEXT",
+          "offset": 85,
+          "bytes": 20
+        },
+        {
+          "name": "STAT_ICC_ID_TEXT",
+          "offset": 106,
+          "bytes": 20
+        },
+        {
+          "name": "STAT_IMEI_TEXT",
+          "offset": 127,
+          "bytes": 15
+        },
+        {
+          "name": "STAT_SERIAL_NUMBER_TEXT",
+          "offset": 143,
+          "bytes": 10
+        },
+        {
+          "name": "STAT_HMI_VERSION",
+          "offset": 154,
+          "bytes": 1
+        }
+      ],
+      "transport": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 164,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 252,
+            "bytes": 164,
+            "uds": 155,
+            "reported": 164,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 253
+      }
+    },
+    "D26E": {
+      "argument": "ID;0xD26E",
+      "at": 1798378707444,
+      "state": "unavailable",
+      "_REQUEST": "22 D2 6E",
+      "_RESPONSE": "62 D2 6E 53 69 6D 20 70 72 6F 66 69 6C 65 73 20 6E 6F 74 20 61 76 61 69 6C 61 62 6C 65 00 00 53 69 6D 20 70 72 6F 66 69 6C 65 73 20 6E 6F 74 20 61 76 61 69 6C 61 62 6C 65 00 53 69 6D 20 70 72 6F 66 69 6C 65 73 20 6E 6F 74 20 61 76 61 69 6C 61 62 6C 65 00 00 00 00 00 00 00 00 00",
+      "responseBytes": 93,
+      "responseState": "included",
+      "JOB_STATUS": "POSITIVE",
+      "RES": null,
+      "STAT": {},
+      "layout": [],
+      "profiles": [],
+      "transport": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 102,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 193,
+            "bytes": 102,
+            "uds": 93,
+            "reported": 102,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 194
+      }
+    },
+    "D25F": {
+      "argument": "ID;0xD25F",
+      "at": 1798378723024,
+      "state": "ok",
+      "_REQUEST": "22 D2 5F",
+      "_RESPONSE": "62 D2 5F 38 39 34 39 33 32 30 30 30 35 32 38 31 37 34 39 36 38 31 66 00",
+      "responseBytes": 24,
+      "responseState": "included",
+      "JOB_STATUS": "POSITIVE",
+      "RES": null,
+      "STAT": {
+        "STAT_EUICC_ID_TEXT": "8949320005281749681f"
+      },
+      "layout": [
+        {
+          "name": "STAT_EUICC_ID_TEXT",
+          "offset": 3,
+          "bytes": 20
+        }
+      ],
+      "euicc": {
+        "padded": true,
+        "digits": false,
+        "placeholder": false,
+        "textLength": 20
+      },
+      "transport": {
+        "events": 1,
+        "pending": 0,
+        "transportPending": 0,
+        "shortFrames": 0,
+        "extraBytes": 0,
+        "other": 0,
+        "invalid": 0,
+        "complete": 1,
+        "maxBytes": 33,
+        "omitted": 0,
+        "samples": [
+          {
+            "ms": 149,
+            "bytes": 33,
+            "uds": 24,
+            "reported": 33,
+            "lengthBasis": "frame",
+            "kind": "positive"
+          }
+        ],
+        "elapsedMs": 149
+      }
+    }
+  },
+  "network310170": {
+    "seenIn": [],
+    "codes": {
+      "subscriber": "250002",
+      "nad": "250002",
+      "d0ce": "250002",
+      "mgu": "250002"
+    },
+    "active": "unavailable",
+    "activeSlot": null,
+    "commonSource": "NAD and D0CE use NetworkRegistrationDataset",
+    "physicalSim": "unverified"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "at": 1798378721605,
+  "finishedAt": 1798378723531,
+  "state": "ok",
+  "source": "ATM2",
+  "address": "0x61",
+  "originalXmlRead": false,
+  "fieldWidth": 29,
+  "d0ce": {
+    "state": "ok",
+    "idState": "received",
+    "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+    "ecu": "ATM02",
+    "smcc": "250",
+    "smnc": "002",
+    "at": 1798378722519,
+    "tasu": {
+      "events": 1,
+      "pending": 0,
+      "transportPending": 0,
+      "shortFrames": 0,
+      "extraBytes": 0,
+      "other": 0,
+      "invalid": 0,
+      "complete": 1,
+      "maxBytes": 164,
+      "omitted": 0,
+      "samples": [
+        {
+          "ms": 252,
+          "bytes": 164,
+          "uds": 155,
+          "reported": 164,
+          "lengthBasis": "frame",
+          "kind": "positive"
+        }
+      ],
+      "elapsedMs": 253
+    }
+  },
+  "d0d3": {
+    "at": 1798378721911,
+    "state": "ok",
+    "idState": "empty",
+    "status": 0,
+    "writeState": "idle",
+    "tasu": {
+      "events": 1,
+      "pending": 0,
+      "transportPending": 0,
+      "shortFrames": 0,
+      "extraBytes": 0,
+      "other": 0,
+      "invalid": 0,
+      "complete": 1,
+      "maxBytes": 59,
+      "omitted": 0,
+      "samples": [
+        {
+          "ms": 145,
+          "bytes": 59,
+          "uds": 50,
+          "reported": 59,
+          "lengthBasis": "frame",
+          "kind": "positive"
+        }
+      ],
+      "elapsedMs": 145
+    }
+  },
+  "mgu": {
+    "source": "MGU",
+    "ecu": "HU_MGU_HIGHF",
+    "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+    "otaID": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+    "smcc": "250",
+    "smnc": "002",
+    "otaIDState": "received",
+    "provisioningAttributesState": "received",
+    "attributesAt": 1798378710762
+  },
+  "documents": {
+    "ota": "notRead",
+    "das": "notRead",
+    "reason": "noDocumentReaderInReviewedInterface"
+  },
+  "comparison": {
+    "current": "sameField",
+    "ota": "sameField",
+    "tester": "unavailable"
+  },
+  "d25f": {
+    "at": 1798378723024,
+    "state": "ok",
+    "payloadLength": 21,
+    "padded": true,
+    "textLength": 20,
+    "digits": false,
+    "placeholder": false,
+    "tasu": {
+      "events": 1,
+      "pending": 0,
+      "transportPending": 0,
+      "shortFrames": 0,
+      "extraBytes": 0,
+      "other": 0,
+      "invalid": 0,
+      "complete": 1,
+      "maxBytes": 33,
+      "omitted": 0,
+      "samples": [
+        {
+          "ms": 149,
+          "bytes": 33,
+          "uds": 24,
+          "reported": 33,
+          "lengthBasis": "frame",
+          "kind": "positive"
+        }
+      ],
+      "elapsedMs": 149
+    }
+  },
+  "e405": {
+    "state": "ok",
+    "apn": "inactive",
+    "ip": "empty",
+    "at": 1798378723531
+  }
+}

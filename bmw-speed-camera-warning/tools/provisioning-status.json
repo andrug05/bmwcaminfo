@@ -1,0 +1,732 @@
+{
+  "state": "partial",
+  "at": 1798378710510,
+  "source": "MGU",
+  "filtered": false,
+  "originalDocument": false,
+  "enumeration": "knownSectionsOnly",
+  "known": 53,
+  "received": 15,
+  "redacted": 0,
+  "formats": {
+    "xml": true,
+    "json": true,
+    "map": true
+  },
+  "metadata": {
+    "otaID": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+    "otaIDState": "received",
+    "attributesAt": 1798378710762,
+    "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+    "ecu": "HU_MGU_HIGHF",
+    "smcc": "250",
+    "smnc": "002",
+    "provisioningAttributesState": "received"
+  },
+  "groups": [
+    {
+      "first": 0,
+      "count": 40,
+      "filter": "sent",
+      "expressions": 35,
+      "query": "answered"
+    },
+    {
+      "first": 40,
+      "count": 13,
+      "filter": "sent",
+      "expressions": 3,
+      "query": "answered"
+    }
+  ],
+  "sections": {
+    "subscription_settings": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "modem": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "volte": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "gprs": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "proxy": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "joynr": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 12
+    },
+    "necema": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 16
+    },
+    "eCallLog": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "eCallAudio": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "satelic": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "EraGlonass": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "encryption": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "lsc": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "lsc_otd": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "QoS_settings": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_door_unlock": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_door_lock": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "vehicle_finder": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_climate_timer": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_climate_now": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_light_flash": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_horn_blow": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_charging_profile": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_360": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_engine_start": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_valet_mode_control": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "remote_observer": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "pinguin": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 8
+    },
+    "carsharing_service": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "gps_xtra": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "mqtt_bridge": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "secure_time": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 6
+    },
+    "ecall": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "push": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "wifi": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "smart_connectivity_map": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "rtm": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "rs_play_protection": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "ews": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 10
+    },
+    "wakeup_via_sos_button": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "firewall": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "dns": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "Firewall_Log": {
+      "state": "empty",
+      "query": "empty"
+    },
+    "prov": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 6
+    },
+    "trigger_service": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 8
+    },
+    "main_app": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 90
+    },
+    "routing_table": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 40
+    },
+    "x_call": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 68
+    },
+    "ts_diagnostic_service": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 8
+    },
+    "oapcontroller": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 22
+    },
+    "oap-cdc-2018": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 10
+    },
+    "cdc_jobmanager": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 6
+    },
+    "dumm": {
+      "state": "received",
+      "xml": "received",
+      "json": "received",
+      "map": "received",
+      "xmlSource": "xml",
+      "jsonSource": "json",
+      "redacted": 0,
+      "kept": 30
+    }
+  },
+  "networkSettings": {
+    "source": "MGU Provisioning.getValue",
+    "attempts": [
+      {
+        "expression": "gprs.apn",
+        "state": "empty"
+      },
+      {
+        "expression": "gprs/apn",
+        "state": "invalidExpression"
+      },
+      {
+        "expression": "dns.nameserver",
+        "state": "empty"
+      },
+      {
+        "expression": "dns/nameserver",
+        "state": "invalidExpression"
+      }
+    ],
+    "apn": "invalidExpression",
+    "nameserver": "invalidExpression"
+  },
+  "finishedAt": 1798378721325,
+  "stop": "complete",
+  "knownReceived": 15,
+  "usable": 15,
+  "diagnostics": {
+    "source": "MGU",
+    "counts": {
+      "received": 15,
+      "empty": 38,
+      "noResponse": 0,
+      "other": 0
+    },
+    "formatsBySection": {
+      "prov": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "query": "notRun"
+      },
+      "trigger_service": {
+        "state": "received",
+        "xml": "received",
+        "json": "received",
+        "map": "received",
+        "query": "notRun"
+      }
+    },
+    "prov": {
+      "ota_reception_mode": {
+        "state": "received",
+        "sources": [
+          "xml",
+          "json",
+          "map"
+        ],
+        "value": "joynr"
+      }
+    },
+    "trigger_service": {
+      "enabled": {
+        "state": "received",
+        "sources": [
+          "xml"
+        ],
+        "value": true
+      },
+      "allowed": {
+        "state": "received",
+        "sources": [
+          "xml"
+        ],
+        "value": true
+      },
+      "appStartType": {
+        "state": "received",
+        "sources": [
+          "xml"
+        ],
+        "value": "autostart"
+      },
+      "userLoginRequired": {
+        "state": "received",
+        "sources": [
+          "xml"
+        ],
+        "value": false
+      }
+    },
+    "ProvisioningTelematicECU": {
+      "serviceId": 45212,
+      "instance": "1",
+      "state": "notSeen",
+      "methodCalled": false
+    }
+  },
+  "networkHints": {
+    "source": "MGU Provisioning",
+    "conflicts": [],
+    "necema": {
+      "hub": "North America",
+      "rootRegion": "NA",
+      "be_crl_url_hub": "http",
+      "be_crl_url_root": "http",
+      "be_crl_url_rsu": "http",
+      "be_crl_url_tls": "http",
+      "bocs_url": "https",
+      "hub_cert_url": "https"
+    },
+    "prov": {
+      "proxy_cfg_url": "empty",
+      "url": "empty"
+    },
+    "routing_table": {
+      "netDefault": "notObserved",
+      "net6Default": "notObserved"
+    },
+    "dumm": {
+      "proxy_cfg_url": "empty"
+    }
+  },
+  "routes": {
+    "source": "MGU Provisioning",
+    "runtimeRoutesRead": false,
+    "state": "received",
+    "sourceFormat": "json",
+    "net": 14,
+    "net6": 6,
+    "byFormat": {
+      "json": {
+        "net": 14,
+        "net6": 6
+      },
+      "xml": {
+        "net": 14,
+        "net6": 6
+      }
+    },
+    "disagreement": false,
+    "dumm": {
+      "http_response_timeout": 10,
+      "http_request_processing_timeout": 120,
+      "parallel_transfers": 3
+    },
+    "gprsHint": {
+      "useFromSim": null,
+      "apnKey": false
+    },
+    "sections": {
+      "modem": "empty",
+      "gprs": "empty",
+      "dns": "empty",
+      "proxy": "empty"
+    },
+    "analysis": {
+      "source": "MGU Provisioning",
+      "runtimeRoutesRead": false,
+      "byFormat": {
+        "xml": {
+          "net": {
+            "total": 14,
+            "recognized": 14,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 3,
+            "subnets": 11,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "24": 9,
+              "26": 1,
+              "29": 1,
+              "32": 3
+            }
+          },
+          "net6": {
+            "total": 6,
+            "recognized": 6,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 0,
+            "subnets": 6,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "48": 6
+            }
+          }
+        },
+        "json": {
+          "net": {
+            "total": 14,
+            "recognized": 14,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 3,
+            "subnets": 11,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "24": 9,
+              "26": 1,
+              "29": 1,
+              "32": 3
+            }
+          },
+          "net6": {
+            "total": 6,
+            "recognized": 6,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 0,
+            "subnets": 6,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "48": 6
+            }
+          }
+        },
+        "map": {}
+      },
+      "conflicts": [],
+      "net": {
+        "total": 14,
+        "recognized": 14,
+        "unknown": 0,
+        "wrongFamily": 0,
+        "nonCanonical": 0,
+        "hosts": 3,
+        "subnets": 11,
+        "defaults": 0,
+        "duplicates": 0,
+        "prefixes": {
+          "24": 9,
+          "26": 1,
+          "29": 1,
+          "32": 3
+        }
+      },
+      "netFormat": "json",
+      "net6": {
+        "total": 6,
+        "recognized": 6,
+        "unknown": 0,
+        "wrongFamily": 0,
+        "nonCanonical": 0,
+        "hosts": 0,
+        "subnets": 6,
+        "defaults": 0,
+        "duplicates": 0,
+        "prefixes": {
+          "48": 6
+        }
+      },
+      "net6Format": "json"
+    }
+  },
+  "modem": {
+    "source": "MGU Provisioning",
+    "serviceApnRead": false,
+    "sourcePolicy": {
+      "section": "gprs",
+      "field": "usefromsim",
+      "sources": {},
+      "state": "missing"
+    },
+    "ipPolicy": {
+      "section": "modem",
+      "field": "ip_version",
+      "sources": {},
+      "state": "missing"
+    },
+    "attempts": [
+      {
+        "expression": "gprs/usefromsim",
+        "state": "invalidExpression"
+      },
+      {
+        "expression": "gprs.usefromsim",
+        "state": "empty"
+      },
+      {
+        "expression": "modem/ip_version",
+        "state": "invalidExpression"
+      },
+      {
+        "expression": "modem.ip_version",
+        "state": "empty"
+      }
+    ],
+    "repeat": {
+      "at": 1798378721311,
+      "state": "received",
+      "profile": 3,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "net": 14,
+      "net6": 6,
+      "netContents": "same",
+      "net6Contents": "same",
+      "dummChanges": []
+    },
+    "observations": [
+      {
+        "at": 1798378717308,
+        "section": "routing_table",
+        "format": "xml",
+        "profile": 3,
+        "net": 14,
+        "net6": 6
+      },
+      {
+        "at": 1798378717312,
+        "section": "routing_table",
+        "format": "json",
+        "profile": 3,
+        "net": 14,
+        "net6": 6
+      },
+      {
+        "at": 1798378717313,
+        "section": "routing_table",
+        "format": "map",
+        "profile": 3
+      },
+      {
+        "at": 1798378717345,
+        "section": "dumm",
+        "format": "xml",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        }
+      },
+      {
+        "at": 1798378717346,
+        "section": "dumm",
+        "format": "json",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        }
+      },
+      {
+        "at": 1798378717348,
+        "section": "dumm",
+        "format": "map",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        }
+      }
+    ],
+    "omitted": 0
+  },
+  "providerMetadata": {
+    "otaID": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+    "provisioningAttributes": {
+      "vin": "5UXTA6C02M9H00646",
+      "currentProvId": "990f6ece-8eb5-4ca5-9b36-4c4aa",
+      "smcc": "250",
+      "smnc": "002",
+      "ecu": "HU_MGU_HIGHF",
+      "hwPU": "24-03",
+      "swPU": "23-03",
+      "swVersion": "mguP18_23w44.2-1-3",
+      "hmiVersion": "2"
+    }
+  }
+}

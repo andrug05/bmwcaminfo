@@ -1,0 +1,131 @@
+{
+  "requested": false,
+  "atmInternet": "unverified",
+  "serviceApn": "unverified",
+  "packetRegistration": 1,
+  "data": 2,
+  "acm": {
+    "device": "BMW",
+    "connection": "connected",
+    "technology": 8
+  },
+  "observedAt": 1798378740343,
+  "dns": "timeout",
+  "bmwLookup": {
+    "target": "www.bmw.com",
+    "source": "MGU.lookup",
+    "startedAt": 1798378706965,
+    "timeoutMs": 10000,
+    "intervalMs": 1000,
+    "rounds": 3,
+    "families": {
+      "ipv4": {
+        "attempts": [
+          {
+            "round": 1,
+            "at": 1798378706966,
+            "elapsedMs": 10007,
+            "state": "timeout"
+          },
+          {
+            "round": 2,
+            "at": 1798378718094,
+            "elapsedMs": 10000,
+            "state": "timeout"
+          },
+          {
+            "round": 3,
+            "at": 1798378729203,
+            "elapsedMs": 10136,
+            "state": "timeout"
+          }
+        ],
+        "successes": 0,
+        "timeouts": 3,
+        "state": "timeout"
+      },
+      "ipv6": {
+        "attempts": [
+          {
+            "round": 1,
+            "at": 1798378706966,
+            "elapsedMs": 10007,
+            "state": "timeout"
+          },
+          {
+            "round": 2,
+            "at": 1798378718094,
+            "elapsedMs": 10000,
+            "state": "timeout"
+          },
+          {
+            "round": 3,
+            "at": 1798378729203,
+            "elapsedMs": 10137,
+            "state": "timeout"
+          }
+        ],
+        "successes": 0,
+        "timeouts": 3,
+        "state": "timeout"
+      }
+    },
+    "at": 1798378739342,
+    "ipv4": false,
+    "ipv6": false,
+    "state": "timeout"
+  },
+  "resolverCounts": {
+    "state": "read",
+    "ipv4": 1,
+    "ipv6": 0,
+    "other": 0,
+    "source": "MGU dns.getServers"
+  },
+  "publicApn": "inactive",
+  "bmwTraffic": {
+    "state": "difference",
+    "receivedBytes": 0,
+    "sentBytes": 0
+  },
+  "simId": {
+    "d25f": "present",
+    "d0ce": "placeholder",
+    "comparison": "unavailable",
+    "origin": "unverified"
+  },
+  "certificateDates": {
+    "state": "notSeen"
+  },
+  "backendCertificates": false,
+  "mguSettings": {
+    "source": "MGU Provisioning.getValue",
+    "attempts": [
+      {
+        "expression": "gprs.apn",
+        "state": "empty"
+      },
+      {
+        "expression": "gprs/apn",
+        "state": "invalidExpression"
+      },
+      {
+        "expression": "dns.nameserver",
+        "state": "empty"
+      },
+      {
+        "expression": "dns/nameserver",
+        "state": "invalidExpression"
+      }
+    ],
+    "apn": "invalidExpression",
+    "nameserver": "invalidExpression"
+  },
+  "mguSections": {
+    "gprs": "empty",
+    "modem": "empty",
+    "dns": "empty"
+  },
+  "control": null,
+  "verdict": "notRequested"
+}

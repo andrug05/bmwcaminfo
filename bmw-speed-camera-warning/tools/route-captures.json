@@ -1,0 +1,341 @@
+{
+  "source": "MGU Provisioning.getValueJSON",
+  "runtimeRoutesRead": false,
+  "limit": 16,
+  "records": [
+    {
+      "at": 1798368579370,
+      "kind": "initial",
+      "profile": 3,
+      "state": "received",
+      "requestedAt": 1798368579375,
+      "finishedAt": 1798368579399,
+      "net": 14,
+      "net6": 6,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "source": "OTA",
+      "elapsedMs": 29
+    },
+    {
+      "at": 1798374121387,
+      "kind": "initial",
+      "profile": 3,
+      "state": "received",
+      "requestedAt": 1798374121404,
+      "finishedAt": 1798374121449,
+      "net": 14,
+      "net6": 6,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "source": "OTA",
+      "elapsedMs": 62,
+      "comparison": {
+        "previousAt": 1798368579370,
+        "previousSource": "OTA",
+        "dummChanges": [],
+        "net": {
+          "delta": 0,
+          "contents": "same"
+        },
+        "net6": {
+          "delta": 0,
+          "contents": "same"
+        }
+      }
+    },
+    {
+      "at": 1798374522817,
+      "kind": "initial",
+      "profile": 3,
+      "state": "received",
+      "requestedAt": 1798374522855,
+      "finishedAt": 1798374522866,
+      "net": 14,
+      "net6": 6,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "source": "OTA",
+      "elapsedMs": 49,
+      "comparison": {
+        "previousAt": 1798374121387,
+        "previousSource": "OTA",
+        "dummChanges": [],
+        "net": {
+          "delta": 0,
+          "contents": "same"
+        },
+        "net6": {
+          "delta": 0,
+          "contents": "same"
+        }
+      }
+    },
+    {
+      "at": 1798374986954,
+      "kind": "initial",
+      "profile": 3,
+      "state": "received",
+      "requestedAt": 1798374986979,
+      "finishedAt": 1798374987001,
+      "net": 14,
+      "net6": 6,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "source": "OTA",
+      "elapsedMs": 47,
+      "comparison": {
+        "previousAt": 1798374522817,
+        "previousSource": "OTA",
+        "dummChanges": [],
+        "net": {
+          "delta": 0,
+          "contents": "same"
+        },
+        "net6": {
+          "delta": 0,
+          "contents": "same"
+        }
+      }
+    },
+    {
+      "at": 1798376063360,
+      "kind": "initial",
+      "profile": 2,
+      "state": "superseded",
+      "finishedAt": 1798376063399,
+      "source": "DAS",
+      "elapsedMs": 39
+    },
+    {
+      "at": 1798376063399,
+      "kind": "switch",
+      "profile": 3,
+      "state": "received",
+      "from": 2,
+      "requestedAt": 1798376063471,
+      "finishedAt": 1798376063700,
+      "net": 70,
+      "net6": 11,
+      "dumm": {
+        "http_response_timeout": 60,
+        "http_request_processing_timeout": 900,
+        "parallel_transfers": 6
+      },
+      "source": "OTA",
+      "fromSource": "DAS",
+      "elapsedMs": 301,
+      "comparison": {
+        "previousAt": 1798374986954,
+        "previousSource": "OTA",
+        "dummChanges": [
+          "http_response_timeout",
+          "http_request_processing_timeout",
+          "parallel_transfers"
+        ],
+        "net": {
+          "delta": 56,
+          "contents": "different"
+        },
+        "net6": {
+          "delta": 5,
+          "contents": "different"
+        }
+      }
+    },
+    {
+      "at": 1798377895054,
+      "kind": "initial",
+      "profile": 3,
+      "state": "superseded",
+      "requestedAt": 1798377895066,
+      "finishedAt": 1798377895138,
+      "source": "OTA",
+      "elapsedMs": 84
+    },
+    {
+      "at": 1798377895137,
+      "kind": "switch",
+      "profile": 2,
+      "state": "superseded",
+      "from": 3,
+      "finishedAt": 1798377897153,
+      "source": "DAS",
+      "fromSource": "OTA",
+      "elapsedMs": 2016
+    },
+    {
+      "at": 1798377897153,
+      "kind": "switch",
+      "profile": 3,
+      "state": "received",
+      "from": 2,
+      "requestedAt": 1798377897252,
+      "finishedAt": 1798377897400,
+      "net": 70,
+      "net6": 11,
+      "dumm": {
+        "http_response_timeout": 60,
+        "http_request_processing_timeout": 900,
+        "parallel_transfers": 6
+      },
+      "source": "OTA",
+      "fromSource": "DAS",
+      "elapsedMs": 247,
+      "comparison": {
+        "previousAt": 1798376063399,
+        "previousSource": "OTA",
+        "dummChanges": [],
+        "net": {
+          "delta": 0,
+          "contents": "same"
+        },
+        "net6": {
+          "delta": 0,
+          "contents": "same"
+        }
+      }
+    },
+    {
+      "at": 1798378169038,
+      "kind": "initial",
+      "profile": 2,
+      "state": "superseded",
+      "requestedAt": 1798378169136,
+      "finishedAt": 1798378172043,
+      "source": "DAS",
+      "elapsedMs": 3005
+    },
+    {
+      "at": 1798378172043,
+      "kind": "switch",
+      "profile": 3,
+      "state": "received",
+      "from": 2,
+      "requestedAt": 1798378172759,
+      "finishedAt": 1798378174212,
+      "net": 70,
+      "net6": 11,
+      "dumm": {
+        "http_response_timeout": 60,
+        "http_request_processing_timeout": 900,
+        "parallel_transfers": 6
+      },
+      "source": "OTA",
+      "fromSource": "DAS",
+      "elapsedMs": 2169,
+      "comparison": {
+        "previousAt": 1798377897153,
+        "previousSource": "OTA",
+        "dummChanges": [],
+        "net": {
+          "delta": 0,
+          "contents": "same"
+        },
+        "net6": {
+          "delta": 0,
+          "contents": "same"
+        }
+      }
+    },
+    {
+      "at": 1798378212849,
+      "kind": "initial",
+      "profile": 2,
+      "state": "superseded",
+      "finishedAt": 1798378212957,
+      "source": "DAS",
+      "elapsedMs": 108
+    },
+    {
+      "at": 1798378212956,
+      "kind": "switch",
+      "profile": 3,
+      "state": "received",
+      "from": 2,
+      "requestedAt": 1798378213064,
+      "finishedAt": 1798378213344,
+      "net": 70,
+      "net6": 11,
+      "dumm": {
+        "http_response_timeout": 60,
+        "http_request_processing_timeout": 900,
+        "parallel_transfers": 6
+      },
+      "source": "OTA",
+      "fromSource": "DAS",
+      "elapsedMs": 388,
+      "comparison": {
+        "previousAt": 1798378172043,
+        "previousSource": "OTA",
+        "dummChanges": [],
+        "net": {
+          "delta": 0,
+          "contents": "same"
+        },
+        "net6": {
+          "delta": 0,
+          "contents": "same"
+        }
+      }
+    },
+    {
+      "at": 1798378294232,
+      "kind": "initial",
+      "profile": 3,
+      "state": "interrupted",
+      "requestedAt": 1798378294575,
+      "finishedAt": 1798378294710,
+      "source": "OTA",
+      "elapsedMs": 478
+    },
+    {
+      "at": 1798378633294,
+      "kind": "initial",
+      "profile": 3,
+      "state": "received",
+      "requestedAt": 1798378633310,
+      "finishedAt": 1798378633335,
+      "net": 14,
+      "net6": 6,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "source": "OTA",
+      "elapsedMs": 41,
+      "comparison": {
+        "previousAt": 1798378212956,
+        "previousSource": "OTA",
+        "dummChanges": [
+          "http_response_timeout",
+          "http_request_processing_timeout",
+          "parallel_transfers"
+        ],
+        "net": {
+          "delta": -56,
+          "contents": "different"
+        },
+        "net6": {
+          "delta": -5,
+          "contents": "different"
+        }
+      }
+    }
+  ],
+  "switches": 5,
+  "capturedSwitches": 4
+}

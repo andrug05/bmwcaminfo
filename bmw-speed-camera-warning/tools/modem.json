@@ -1,0 +1,166 @@
+{
+  "source": "MGU",
+  "withinRead": {
+    "state": "sameCounts",
+    "from": 1798378717308,
+    "to": 1798378721311,
+    "netDelta": 0,
+    "net6Delta": 0,
+    "sameSourceAtEndpoints": true
+  },
+  "runtimeRoutesRead": false,
+  "activePdpRead": false,
+  "configuration": {
+    "source": "MGU Provisioning",
+    "serviceApnRead": false,
+    "sourcePolicy": {
+      "section": "gprs",
+      "field": "usefromsim",
+      "sources": {},
+      "state": "missing"
+    },
+    "ipPolicy": {
+      "section": "modem",
+      "field": "ip_version",
+      "sources": {},
+      "state": "missing"
+    },
+    "attempts": [
+      {
+        "expression": "gprs/usefromsim",
+        "state": "invalidExpression"
+      },
+      {
+        "expression": "gprs.usefromsim",
+        "state": "empty"
+      },
+      {
+        "expression": "modem/ip_version",
+        "state": "invalidExpression"
+      },
+      {
+        "expression": "modem.ip_version",
+        "state": "empty"
+      }
+    ],
+    "repeat": {
+      "at": 1798378721311,
+      "state": "received",
+      "profile": 3,
+      "dumm": {
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3
+      },
+      "net": 14,
+      "net6": 6,
+      "netContents": "same",
+      "net6Contents": "same",
+      "dummChanges": []
+    },
+    "observations": [
+      {
+        "at": 1798378717308,
+        "section": "routing_table",
+        "format": "xml",
+        "profile": 3,
+        "net": 14,
+        "net6": 6
+      },
+      {
+        "at": 1798378717312,
+        "section": "routing_table",
+        "format": "json",
+        "profile": 3,
+        "net": 14,
+        "net6": 6
+      },
+      {
+        "at": 1798378717313,
+        "section": "routing_table",
+        "format": "map",
+        "profile": 3
+      },
+      {
+        "at": 1798378717345,
+        "section": "dumm",
+        "format": "xml",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        }
+      },
+      {
+        "at": 1798378717346,
+        "section": "dumm",
+        "format": "json",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        }
+      },
+      {
+        "at": 1798378717348,
+        "section": "dumm",
+        "format": "map",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        }
+      }
+    ],
+    "omitted": 0
+  },
+  "events": [
+    {
+      "at": 1798378706961,
+      "line": 1,
+      "ps": 1,
+      "rat": 7,
+      "data": 2,
+      "acmDevice": 0,
+      "acmStatus": 3,
+      "acmTech": 8,
+      "phoneState": 2,
+      "profile": 3,
+      "update": 1,
+      "ipv4": 0,
+      "ipv6": 2
+    }
+  ],
+  "omitted": 0,
+  "phoneState": 2,
+  "sincePrevious": {
+    "state": "compared",
+    "from": 1798378676249,
+    "to": 1798378740343,
+    "directSwitches": 0,
+    "profileBefore": 3,
+    "profileNow": 3,
+    "dummChanges": [],
+    "net": {
+      "delta": 0,
+      "contents": "same"
+    },
+    "net6": {
+      "delta": 0,
+      "contents": "same"
+    },
+    "sameNetwork": true,
+    "bmw": {
+      "state": "difference",
+      "receivedBytes": 0,
+      "sentBytes": 0
+    },
+    "routeChange": "same",
+    "dummChanged": false,
+    "changeContext": "noConfirmedChange",
+    "cause": "unverified"
+  }
+}

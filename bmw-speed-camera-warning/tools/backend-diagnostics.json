@@ -1,0 +1,1520 @@
+{
+  "source": "MGU",
+  "startedAt": 1798378706962,
+  "certificateCheck": {
+    "at": 1798378707250,
+    "state": "ok",
+    "checks": {
+      "CERTIFICATES": 0,
+      "BINDINGS": 0,
+      "OTHER_BINDINGS": 0,
+      "ONLINE_CERTIFICATES": 0,
+      "ONLINE_BINDINGS": 0
+    },
+    "countRaw": 5
+  },
+  "http": {
+    "source": "DUMM.transferFinished",
+    "instance": "1",
+    "selective": true,
+    "state": "subscribed",
+    "total": 2,
+    "invalid": 0,
+    "errors": {
+      "TIMEOUT": 2
+    },
+    "classes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "recent": [
+      {
+        "at": 1798378719194,
+        "http": null,
+        "result": "TIMEOUT"
+      },
+      {
+        "at": 1798378725209,
+        "http": null,
+        "result": "TIMEOUT"
+      }
+    ]
+  },
+  "dns": {
+    "target": "www.bmw.com",
+    "source": "MGU.lookup",
+    "startedAt": 1798378706965,
+    "timeoutMs": 10000,
+    "intervalMs": 1000,
+    "rounds": 3,
+    "families": {
+      "ipv4": {
+        "attempts": [
+          {
+            "round": 1,
+            "at": 1798378706966,
+            "elapsedMs": 10007,
+            "state": "timeout"
+          },
+          {
+            "round": 2,
+            "at": 1798378718094,
+            "elapsedMs": 10000,
+            "state": "timeout"
+          },
+          {
+            "round": 3,
+            "at": 1798378729203,
+            "elapsedMs": 10136,
+            "state": "timeout"
+          }
+        ],
+        "successes": 0,
+        "timeouts": 3,
+        "state": "timeout"
+      },
+      "ipv6": {
+        "attempts": [
+          {
+            "round": 1,
+            "at": 1798378706966,
+            "elapsedMs": 10007,
+            "state": "timeout"
+          },
+          {
+            "round": 2,
+            "at": 1798378718094,
+            "elapsedMs": 10000,
+            "state": "timeout"
+          },
+          {
+            "round": 3,
+            "at": 1798378729203,
+            "elapsedMs": 10137,
+            "state": "timeout"
+          }
+        ],
+        "successes": 0,
+        "timeouts": 3,
+        "state": "timeout"
+      }
+    },
+    "at": 1798378739342,
+    "ipv4": false,
+    "ipv6": false,
+    "state": "timeout"
+  },
+  "certificateDates": {
+    "state": "notSeen"
+  },
+  "finishedAt": 1798378740345,
+  "necema": {
+    "validBackendCertificatesPresent": false,
+    "validType1BindingsPresent": true
+  },
+  "ipSummary": {
+    "ipv4": 0,
+    "ipv6": 2,
+    "empty": 2,
+    "invalid": 0,
+    "declared": {
+      "ipv4": 0,
+      "ipv6": 4,
+      "noConnection": 0,
+      "unknown": 0,
+      "invalid": 0,
+      "mismatch": 0
+    },
+    "v6Scope": {
+      "linkLocal": 0,
+      "uniqueLocal": 0,
+      "loopback": 0,
+      "mapped": 0,
+      "other": 2
+    }
+  },
+  "provisioning": {
+    "source": "MGU Provisioning",
+    "conflicts": [],
+    "necema": {
+      "hub": "North America",
+      "rootRegion": "NA",
+      "be_crl_url_hub": "http",
+      "be_crl_url_root": "http",
+      "be_crl_url_rsu": "http",
+      "be_crl_url_tls": "http",
+      "bocs_url": "https",
+      "hub_cert_url": "https"
+    },
+    "prov": {
+      "proxy_cfg_url": "empty",
+      "url": "empty"
+    },
+    "routing_table": {
+      "netDefault": "notObserved",
+      "net6Default": "notObserved"
+    },
+    "dumm": {
+      "proxy_cfg_url": "empty"
+    }
+  },
+  "updates": {
+    "windowHours": 24,
+    "observations": [
+      {
+        "at": 1798292607012,
+        "state": 1,
+        "channel": 0,
+        "ps": 1
+      },
+      {
+        "at": 1798322167808,
+        "state": 3,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798322167810,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798368615804,
+        "state": 3,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798368615808,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798375106306,
+        "state": 3,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798375106308,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798376068664,
+        "state": 1,
+        "channel": 1,
+        "ps": 1
+      },
+      {
+        "at": 1798376080392,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798376083605,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798377900195,
+        "state": 1,
+        "channel": 1,
+        "ps": 1
+      },
+      {
+        "at": 1798378174080,
+        "state": 1,
+        "channel": 1,
+        "ps": 1
+      },
+      {
+        "at": 1798378231856,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798378243781,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      },
+      {
+        "at": 1798378633381,
+        "state": 1,
+        "channel": 2,
+        "ps": 1
+      }
+    ],
+    "failureSeen": true,
+    "lastFailure": {
+      "at": 1798375106306,
+      "state": 3,
+      "channel": 2,
+      "ps": 1
+    }
+  },
+  "atm2": {
+    "source": "ATM2 03178A / 17F0",
+    "snapshotRead": "notRead",
+    "snapshotReason": "noMatchingDtc",
+    "httpAndSslRecords": []
+  },
+  "routes": {
+    "source": "MGU Provisioning",
+    "net": 14,
+    "net6": 6,
+    "state": "received",
+    "disagreement": false,
+    "analysis": {
+      "source": "MGU Provisioning",
+      "runtimeRoutesRead": false,
+      "byFormat": {
+        "xml": {
+          "net": {
+            "total": 14,
+            "recognized": 14,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 3,
+            "subnets": 11,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "24": 9,
+              "26": 1,
+              "29": 1,
+              "32": 3
+            }
+          },
+          "net6": {
+            "total": 6,
+            "recognized": 6,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 0,
+            "subnets": 6,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "48": 6
+            }
+          }
+        },
+        "json": {
+          "net": {
+            "total": 14,
+            "recognized": 14,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 3,
+            "subnets": 11,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "24": 9,
+              "26": 1,
+              "29": 1,
+              "32": 3
+            }
+          },
+          "net6": {
+            "total": 6,
+            "recognized": 6,
+            "unknown": 0,
+            "wrongFamily": 0,
+            "nonCanonical": 0,
+            "hosts": 0,
+            "subnets": 6,
+            "defaults": 0,
+            "duplicates": 0,
+            "prefixes": {
+              "48": 6
+            }
+          }
+        },
+        "map": {}
+      },
+      "conflicts": [],
+      "net": {
+        "total": 14,
+        "recognized": 14,
+        "unknown": 0,
+        "wrongFamily": 0,
+        "nonCanonical": 0,
+        "hosts": 3,
+        "subnets": 11,
+        "defaults": 0,
+        "duplicates": 0,
+        "prefixes": {
+          "24": 9,
+          "26": 1,
+          "29": 1,
+          "32": 3
+        }
+      },
+      "netFormat": "json",
+      "net6": {
+        "total": 6,
+        "recognized": 6,
+        "unknown": 0,
+        "wrongFamily": 0,
+        "nonCanonical": 0,
+        "hosts": 0,
+        "subnets": 6,
+        "defaults": 0,
+        "duplicates": 0,
+        "prefixes": {
+          "48": 6
+        }
+      },
+      "net6Format": "json"
+    },
+    "comparison": {
+      "source": "MGU Provisioning",
+      "state": "compared",
+      "previous": {
+        "at": 1798378676249,
+        "net": 14,
+        "net6": 6,
+        "profile": 3,
+        "update": 1,
+        "startable": 1,
+        "date": "14.03.2024",
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3,
+        "line": 1,
+        "home": "250002",
+        "plmn": "25002",
+        "counterAt": 1798378675750,
+        "bmw": {
+          "rx": 331786418,
+          "tx": 251901219,
+          "records": 1
+        }
+      },
+      "current": {
+        "at": 1798378740343,
+        "net": 14,
+        "net6": 6,
+        "profile": 3,
+        "update": 1,
+        "startable": 1,
+        "date": "14.03.2024",
+        "http_response_timeout": 10,
+        "http_request_processing_timeout": 120,
+        "parallel_transfers": 3,
+        "line": 1,
+        "home": "250002",
+        "plmn": "25002",
+        "counterAt": 1798378739845,
+        "bmw": {
+          "rx": 331786418,
+          "tx": 251901219,
+          "records": 1
+        }
+      },
+      "net": {
+        "delta": 0,
+        "contents": "same"
+      },
+      "net6": {
+        "delta": 0,
+        "contents": "same"
+      },
+      "dummChanges": []
+    }
+  },
+  "coverage": {
+    "myBMW": "unverified",
+    "tls": "unverified",
+    "runtimeRoutes": "unverified",
+    "dnsPath": "unverified"
+  },
+  "timeline": {
+    "source": "MGU Provisioning",
+    "limit": 64,
+    "events": [
+      {
+        "at": 1798240386548,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798240386641,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798240411985,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798240411988,
+        "kind": "availability",
+        "profile": 3,
+        "update": 3,
+        "startable": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798286239687,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798286239691,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798291835114,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798291835168,
+        "kind": "date",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "source": "OTA"
+      },
+      {
+        "at": 1798291835043,
+        "kind": "initial",
+        "profile": 2,
+        "source": "DAS"
+      },
+      {
+        "at": 1798291837728,
+        "kind": "date",
+        "profile": 2,
+        "date": "14.03.2024",
+        "source": "DAS"
+      },
+      {
+        "at": 1798291837749,
+        "kind": "switch",
+        "profile": 3,
+        "date": "14.03.2024",
+        "from": 2,
+        "source": "OTA",
+        "fromSource": "DAS"
+      },
+      {
+        "at": 1798292078829,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798292078830,
+        "kind": "availability",
+        "profile": 3,
+        "update": 3,
+        "startable": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798292556679,
+        "kind": "availability",
+        "profile": 3,
+        "update": 1,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798292559377,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798292604208,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798292604232,
+        "kind": "date",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "source": "OTA"
+      },
+      {
+        "at": 1798292604235,
+        "kind": "switch",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "from": 3,
+        "source": "DAS",
+        "fromSource": "OTA"
+      },
+      {
+        "at": 1798292604793,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "previousDate": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798292604825,
+        "kind": "switch",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "from": 2,
+        "source": "OTA",
+        "fromSource": "DAS"
+      },
+      {
+        "at": 1798321625949,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798321626554,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798322034000,
+        "kind": "availability",
+        "profile": 3,
+        "update": 1,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798322047591,
+        "kind": "availability",
+        "profile": 3,
+        "update": 1,
+        "startable": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798322047596,
+        "kind": "availability",
+        "profile": 3,
+        "update": 1,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798322167808,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798322167809,
+        "kind": "availability",
+        "profile": 3,
+        "update": 3,
+        "startable": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798368579370,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798368579424,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798368615804,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798368615806,
+        "kind": "availability",
+        "profile": 3,
+        "update": 3,
+        "startable": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798374121387,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798374121461,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798374522817,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798374522826,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798374986954,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798374987011,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798375106306,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798375106307,
+        "kind": "availability",
+        "profile": 3,
+        "update": 3,
+        "startable": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798375484040,
+        "kind": "availability",
+        "profile": 3,
+        "update": 1,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798375486366,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798376063360,
+        "kind": "initial",
+        "profile": 2,
+        "source": "DAS"
+      },
+      {
+        "at": 1798376063389,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798376063391,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "previousDate": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798376063399,
+        "kind": "switch",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "from": 2,
+        "source": "OTA",
+        "fromSource": "DAS"
+      },
+      {
+        "at": 1798377895054,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798377895084,
+        "kind": "date",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "source": "OTA"
+      },
+      {
+        "at": 1798377895137,
+        "kind": "switch",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "from": 3,
+        "source": "DAS",
+        "fromSource": "OTA"
+      },
+      {
+        "at": 1798377895277,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "previousDate": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798377897153,
+        "kind": "switch",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "from": 2,
+        "source": "OTA",
+        "fromSource": "DAS"
+      },
+      {
+        "at": 1798378138284,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798378139807,
+        "kind": "failure",
+        "profile": 3,
+        "update": 3,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "at": 1798378169038,
+        "kind": "initial",
+        "profile": 2,
+        "source": "DAS"
+      },
+      {
+        "at": 1798378169114,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798378172025,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "previousDate": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798378172043,
+        "kind": "switch",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "from": 2,
+        "source": "OTA",
+        "fromSource": "DAS"
+      },
+      {
+        "at": 1798378212849,
+        "kind": "initial",
+        "profile": 2,
+        "source": "DAS"
+      },
+      {
+        "at": 1798378212919,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798378212929,
+        "kind": "date",
+        "profile": 2,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "previousDate": "10.11.2021",
+        "source": "DAS"
+      },
+      {
+        "at": 1798378212956,
+        "kind": "switch",
+        "profile": 3,
+        "update": 0,
+        "startable": 0,
+        "date": "14.03.2024",
+        "from": 2,
+        "source": "OTA",
+        "fromSource": "DAS"
+      },
+      {
+        "at": 1798378294232,
+        "kind": "initial",
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "at": 1798378294300,
+        "kind": "date",
+        "profile": 3,
+        "update": 1,
+        "startable": 0,
+        "date": "14.03.2024",
+        "source": "OTA"
+      },
+      {
+        "kind": "initial",
+        "at": 1798378633294,
+        "profile": 3,
+        "source": "OTA"
+      },
+      {
+        "kind": "date",
+        "at": 1798378633355,
+        "profile": 3,
+        "update": 1,
+        "date": "14.03.2024",
+        "source": "OTA"
+      }
+    ],
+    "switches": 8,
+    "lastSwitch": {
+      "at": 1798378212956,
+      "kind": "switch",
+      "profile": 3,
+      "update": 0,
+      "startable": 0,
+      "date": "14.03.2024",
+      "from": 2,
+      "source": "OTA",
+      "fromSource": "DAS"
+    },
+    "lastFailure": {
+      "at": 1798378139807,
+      "kind": "failure",
+      "profile": 3,
+      "update": 3,
+      "startable": 0,
+      "date": "14.03.2024",
+      "source": "OTA"
+    },
+    "saveFailed": false,
+    "routeCaptures": {
+      "source": "MGU Provisioning.getValueJSON",
+      "runtimeRoutesRead": false,
+      "limit": 16,
+      "records": [
+        {
+          "at": 1798368579370,
+          "kind": "initial",
+          "profile": 3,
+          "state": "received",
+          "requestedAt": 1798368579375,
+          "finishedAt": 1798368579399,
+          "net": 14,
+          "net6": 6,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          },
+          "source": "OTA",
+          "elapsedMs": 29
+        },
+        {
+          "at": 1798374121387,
+          "kind": "initial",
+          "profile": 3,
+          "state": "received",
+          "requestedAt": 1798374121404,
+          "finishedAt": 1798374121449,
+          "net": 14,
+          "net6": 6,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          },
+          "source": "OTA",
+          "elapsedMs": 62,
+          "comparison": {
+            "previousAt": 1798368579370,
+            "previousSource": "OTA",
+            "dummChanges": [],
+            "net": {
+              "delta": 0,
+              "contents": "same"
+            },
+            "net6": {
+              "delta": 0,
+              "contents": "same"
+            }
+          }
+        },
+        {
+          "at": 1798374522817,
+          "kind": "initial",
+          "profile": 3,
+          "state": "received",
+          "requestedAt": 1798374522855,
+          "finishedAt": 1798374522866,
+          "net": 14,
+          "net6": 6,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          },
+          "source": "OTA",
+          "elapsedMs": 49,
+          "comparison": {
+            "previousAt": 1798374121387,
+            "previousSource": "OTA",
+            "dummChanges": [],
+            "net": {
+              "delta": 0,
+              "contents": "same"
+            },
+            "net6": {
+              "delta": 0,
+              "contents": "same"
+            }
+          }
+        },
+        {
+          "at": 1798374986954,
+          "kind": "initial",
+          "profile": 3,
+          "state": "received",
+          "requestedAt": 1798374986979,
+          "finishedAt": 1798374987001,
+          "net": 14,
+          "net6": 6,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          },
+          "source": "OTA",
+          "elapsedMs": 47,
+          "comparison": {
+            "previousAt": 1798374522817,
+            "previousSource": "OTA",
+            "dummChanges": [],
+            "net": {
+              "delta": 0,
+              "contents": "same"
+            },
+            "net6": {
+              "delta": 0,
+              "contents": "same"
+            }
+          }
+        },
+        {
+          "at": 1798376063360,
+          "kind": "initial",
+          "profile": 2,
+          "state": "superseded",
+          "finishedAt": 1798376063399,
+          "source": "DAS",
+          "elapsedMs": 39
+        },
+        {
+          "at": 1798376063399,
+          "kind": "switch",
+          "profile": 3,
+          "state": "received",
+          "from": 2,
+          "requestedAt": 1798376063471,
+          "finishedAt": 1798376063700,
+          "net": 70,
+          "net6": 11,
+          "dumm": {
+            "http_response_timeout": 60,
+            "http_request_processing_timeout": 900,
+            "parallel_transfers": 6
+          },
+          "source": "OTA",
+          "fromSource": "DAS",
+          "elapsedMs": 301,
+          "comparison": {
+            "previousAt": 1798374986954,
+            "previousSource": "OTA",
+            "dummChanges": [
+              "http_response_timeout",
+              "http_request_processing_timeout",
+              "parallel_transfers"
+            ],
+            "net": {
+              "delta": 56,
+              "contents": "different"
+            },
+            "net6": {
+              "delta": 5,
+              "contents": "different"
+            }
+          }
+        },
+        {
+          "at": 1798377895054,
+          "kind": "initial",
+          "profile": 3,
+          "state": "superseded",
+          "requestedAt": 1798377895066,
+          "finishedAt": 1798377895138,
+          "source": "OTA",
+          "elapsedMs": 84
+        },
+        {
+          "at": 1798377895137,
+          "kind": "switch",
+          "profile": 2,
+          "state": "superseded",
+          "from": 3,
+          "finishedAt": 1798377897153,
+          "source": "DAS",
+          "fromSource": "OTA",
+          "elapsedMs": 2016
+        },
+        {
+          "at": 1798377897153,
+          "kind": "switch",
+          "profile": 3,
+          "state": "received",
+          "from": 2,
+          "requestedAt": 1798377897252,
+          "finishedAt": 1798377897400,
+          "net": 70,
+          "net6": 11,
+          "dumm": {
+            "http_response_timeout": 60,
+            "http_request_processing_timeout": 900,
+            "parallel_transfers": 6
+          },
+          "source": "OTA",
+          "fromSource": "DAS",
+          "elapsedMs": 247,
+          "comparison": {
+            "previousAt": 1798376063399,
+            "previousSource": "OTA",
+            "dummChanges": [],
+            "net": {
+              "delta": 0,
+              "contents": "same"
+            },
+            "net6": {
+              "delta": 0,
+              "contents": "same"
+            }
+          }
+        },
+        {
+          "at": 1798378169038,
+          "kind": "initial",
+          "profile": 2,
+          "state": "superseded",
+          "requestedAt": 1798378169136,
+          "finishedAt": 1798378172043,
+          "source": "DAS",
+          "elapsedMs": 3005
+        },
+        {
+          "at": 1798378172043,
+          "kind": "switch",
+          "profile": 3,
+          "state": "received",
+          "from": 2,
+          "requestedAt": 1798378172759,
+          "finishedAt": 1798378174212,
+          "net": 70,
+          "net6": 11,
+          "dumm": {
+            "http_response_timeout": 60,
+            "http_request_processing_timeout": 900,
+            "parallel_transfers": 6
+          },
+          "source": "OTA",
+          "fromSource": "DAS",
+          "elapsedMs": 2169,
+          "comparison": {
+            "previousAt": 1798377897153,
+            "previousSource": "OTA",
+            "dummChanges": [],
+            "net": {
+              "delta": 0,
+              "contents": "same"
+            },
+            "net6": {
+              "delta": 0,
+              "contents": "same"
+            }
+          }
+        },
+        {
+          "at": 1798378212849,
+          "kind": "initial",
+          "profile": 2,
+          "state": "superseded",
+          "finishedAt": 1798378212957,
+          "source": "DAS",
+          "elapsedMs": 108
+        },
+        {
+          "at": 1798378212956,
+          "kind": "switch",
+          "profile": 3,
+          "state": "received",
+          "from": 2,
+          "requestedAt": 1798378213064,
+          "finishedAt": 1798378213344,
+          "net": 70,
+          "net6": 11,
+          "dumm": {
+            "http_response_timeout": 60,
+            "http_request_processing_timeout": 900,
+            "parallel_transfers": 6
+          },
+          "source": "OTA",
+          "fromSource": "DAS",
+          "elapsedMs": 388,
+          "comparison": {
+            "previousAt": 1798378172043,
+            "previousSource": "OTA",
+            "dummChanges": [],
+            "net": {
+              "delta": 0,
+              "contents": "same"
+            },
+            "net6": {
+              "delta": 0,
+              "contents": "same"
+            }
+          }
+        },
+        {
+          "at": 1798378294232,
+          "kind": "initial",
+          "profile": 3,
+          "state": "interrupted",
+          "requestedAt": 1798378294575,
+          "finishedAt": 1798378294710,
+          "source": "OTA",
+          "elapsedMs": 478
+        },
+        {
+          "at": 1798378633294,
+          "kind": "initial",
+          "profile": 3,
+          "state": "received",
+          "requestedAt": 1798378633310,
+          "finishedAt": 1798378633335,
+          "net": 14,
+          "net6": 6,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          },
+          "source": "OTA",
+          "elapsedMs": 41,
+          "comparison": {
+            "previousAt": 1798378212956,
+            "previousSource": "OTA",
+            "dummChanges": [
+              "http_response_timeout",
+              "http_request_processing_timeout",
+              "parallel_transfers"
+            ],
+            "net": {
+              "delta": -56,
+              "contents": "different"
+            },
+            "net6": {
+              "delta": -5,
+              "contents": "different"
+            }
+          }
+        }
+      ],
+      "switches": 5,
+      "capturedSwitches": 4
+    }
+  },
+  "modem": {
+    "source": "MGU",
+    "withinRead": {
+      "state": "sameCounts",
+      "from": 1798378717308,
+      "to": 1798378721311,
+      "netDelta": 0,
+      "net6Delta": 0,
+      "sameSourceAtEndpoints": true
+    },
+    "runtimeRoutesRead": false,
+    "activePdpRead": false,
+    "configuration": {
+      "source": "MGU Provisioning",
+      "serviceApnRead": false,
+      "sourcePolicy": {
+        "section": "gprs",
+        "field": "usefromsim",
+        "sources": {},
+        "state": "missing"
+      },
+      "ipPolicy": {
+        "section": "modem",
+        "field": "ip_version",
+        "sources": {},
+        "state": "missing"
+      },
+      "attempts": [
+        {
+          "expression": "gprs/usefromsim",
+          "state": "invalidExpression"
+        },
+        {
+          "expression": "gprs.usefromsim",
+          "state": "empty"
+        },
+        {
+          "expression": "modem/ip_version",
+          "state": "invalidExpression"
+        },
+        {
+          "expression": "modem.ip_version",
+          "state": "empty"
+        }
+      ],
+      "repeat": {
+        "at": 1798378721311,
+        "state": "received",
+        "profile": 3,
+        "dumm": {
+          "http_response_timeout": 10,
+          "http_request_processing_timeout": 120,
+          "parallel_transfers": 3
+        },
+        "net": 14,
+        "net6": 6,
+        "netContents": "same",
+        "net6Contents": "same",
+        "dummChanges": []
+      },
+      "observations": [
+        {
+          "at": 1798378717308,
+          "section": "routing_table",
+          "format": "xml",
+          "profile": 3,
+          "net": 14,
+          "net6": 6
+        },
+        {
+          "at": 1798378717312,
+          "section": "routing_table",
+          "format": "json",
+          "profile": 3,
+          "net": 14,
+          "net6": 6
+        },
+        {
+          "at": 1798378717313,
+          "section": "routing_table",
+          "format": "map",
+          "profile": 3
+        },
+        {
+          "at": 1798378717345,
+          "section": "dumm",
+          "format": "xml",
+          "profile": 3,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          }
+        },
+        {
+          "at": 1798378717346,
+          "section": "dumm",
+          "format": "json",
+          "profile": 3,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          }
+        },
+        {
+          "at": 1798378717348,
+          "section": "dumm",
+          "format": "map",
+          "profile": 3,
+          "dumm": {
+            "http_response_timeout": 10,
+            "http_request_processing_timeout": 120,
+            "parallel_transfers": 3
+          }
+        }
+      ],
+      "omitted": 0
+    },
+    "events": [
+      {
+        "at": 1798378706961,
+        "line": 1,
+        "ps": 1,
+        "rat": 7,
+        "data": 2,
+        "acmDevice": 0,
+        "acmStatus": 3,
+        "acmTech": 8,
+        "phoneState": 2,
+        "profile": 3,
+        "update": 1,
+        "ipv4": 0,
+        "ipv6": 2
+      }
+    ],
+    "omitted": 0,
+    "phoneState": 2,
+    "sincePrevious": {
+      "state": "compared",
+      "from": 1798378676249,
+      "to": 1798378740343,
+      "directSwitches": 0,
+      "profileBefore": 3,
+      "profileNow": 3,
+      "dummChanges": [],
+      "net": {
+        "delta": 0,
+        "contents": "same"
+      },
+      "net6": {
+        "delta": 0,
+        "contents": "same"
+      },
+      "sameNetwork": true,
+      "bmw": {
+        "state": "difference",
+        "receivedBytes": 0,
+        "sentBytes": 0
+      },
+      "routeChange": "same",
+      "dummChanged": false,
+      "changeContext": "noConfirmedChange",
+      "cause": "unverified"
+    }
+  }
+}
